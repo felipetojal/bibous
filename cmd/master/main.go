@@ -21,12 +21,17 @@ func main() {
 	dados := flag.String("data", "./data/master", "diretório dos metadados persistentes")
 	replicas := flag.Int("replicas", 3, "fator padrão de replicação")
 	relay := flag.Bool("relay-recovery", true, "recuperar réplicas por intermédio do mestre (compatibilidade temporária)")
+	padrao := master.DefaultConfig()
+	maxRepairs := flag.Int("max-repairs", padrao.MaxRepairsPerScan, "cópias de blocos refeitas por varredura (limita a banda de re-replicação)")
+	scan := flag.Duration("scan-interval", padrao.ScanInterval, "intervalo entre varreduras de falhas e de re-replicação")
 	flag.Parse()
 
 	// A camada de transporte conhece apenas o protocolo gRPC do armazenamento.
 	configuracao := master.DefaultConfig()
 	configuracao.DefaultReplicas = *replicas
 	configuracao.RelayRecovery = *relay
+	configuracao.MaxRepairsPerScan = *maxRepairs
+	configuracao.ScanInterval = *scan
 	transporte := master.NewGRPCBlockTransport()
 
 	// O domínio é inicializado antes do servidor para carregar o último snapshot.

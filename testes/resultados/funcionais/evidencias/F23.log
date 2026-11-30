@@ -1,0 +1,24 @@
+### F23 — Logs estruturados (RF12)
+### esperado: data/hora, componente, evento, id
+### início: 2026-11-30T13:54:16-0300
+
++ echo '--- mestre'
+--- mestre
++ tail -5 /home/claude/b2/cluster/logs/master.log
+2026/11/30 13:54:05 replica repaired file=/f20/x block=09c1cd3bd7f01de70b0c4d05a829093d destination=storage-3
+2026/11/30 13:54:05 replica repaired file=/f20/x block=f86ce52149518df575b7a15dfb1ff747 destination=storage-4
+2026/11/30 13:54:08 replica repaired file=/f21/a block=0c2520e47e7d65fbc155f30c2db09df7 destination=storage-5
+2026/11/30 13:54:08 replica repaired file=/f21/a block=0ebb4ebb7afc224e042236b41d866496 destination=storage-4
+2026/11/30 13:54:13 mestre iniciado endereço=127.0.0.1:50051 dados=/home/claude/b2/cluster/data/master recuperação_via_mestre=true
++ echo '--- storage-1'
+--- storage-1
++ tail -5 /home/claude/b2/cluster/logs/storage-1.log
+2026/11/30 13:54:00 put node=storage-1 operation=2d5940a671f2aa89675abf2b9736eaf0 block=0ebb4ebb7afc224e042236b41d866496 version=1 error=<nil>
+2026/11/30 13:54:01 put node=storage-1 operation=08a40f2b8aab6c92c32a601d85a319e2 block=81b074eaa88bb6e967a4fabd06aaa771 version=1 error=<nil>
+2026/11/30 13:54:02 put node=storage-1 operation=47cb96e0b61710ebdd6529862e9cc2ef block=ccb627fd604f454e9beb3c01e2062583 version=1 error=<nil>
+2026/11/30 13:54:15 mestre: não conhece o nó (reiniciou?); registrando de novo node=storage-1
+2026/11/30 13:54:15 mestre: nó registrado node=storage-1 address=127.0.0.1:8081 master=127.0.0.1:50051
++ grep -qE '^[0-9]{4}/[0-9]{2}/[0-9]{2} [0-9:]{8} .*(block|node)[_=]' /home/claude/b2/cluster/logs/storage-1.log
++ DETALHE='data/hora e chave=valor, mas sem campo de componente e sem formato JSON'
++ return 2
+### resultado: parcial data/hora e chave=valor, mas sem campo de componente e sem formato JSON

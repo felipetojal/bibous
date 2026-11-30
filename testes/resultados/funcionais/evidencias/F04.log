@@ -1,0 +1,33 @@
+### F04 — Gravar e ler arquivo pequeno (1 KB)
+### esperado: hash igual
+### início: 2026-11-30T13:53:52-0300
+
++ /home/claude/b2/bin/client -q mkdir -p /f04
+diretório criado /f04
++ roundtrip 1024 /f04/pequeno.bin
++ gerar /tmp/bibous-testes-13374/in 1024
++ head -c 1024 /dev/urandom
++ /home/claude/b2/bin/client -q put /tmp/bibous-testes-13374/in /f04/pequeno.bin
+enviado /tmp/bibous-testes-13374/in -> /f04/pequeno.bin (1.0 KiB, 1 blocos, 3 réplicas) em 31ms
++ /home/claude/b2/bin/client -q get /f04/pequeno.bin /tmp/bibous-testes-13374/out
+baixado /f04/pequeno.bin -> /tmp/bibous-testes-13374/out (1.0 KiB) em 3ms, hash conferido
+++ sha /tmp/bibous-testes-13374/in
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/in
+++ cut '-d ' -f1
+++ sha /tmp/bibous-testes-13374/out
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/out
+++ cut '-d ' -f1
++ [[ 9ba4107e89eb7e1a4801ea2522f4a01218c6e80b06e9664f08b4de083dbc172e == \9\b\a\4\1\0\7\e\8\9\e\b\7\e\1\a\4\8\0\1\e\a\2\5\2\2\f\4\a\0\1\2\1\8\c\6\e\8\0\b\0\6\e\9\6\6\4\f\0\8\b\4\d\e\0\8\3\d\b\c\1\7\2\e ]]
+++ sha /tmp/bibous-testes-13374/in
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/in
+++ cut '-d ' -f1
+++ sha /tmp/bibous-testes-13374/out
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/out
+++ cut '-d ' -f1
++ echo 'sha256 local=9ba4107e89eb7e1a4801ea2522f4a01218c6e80b06e9664f08b4de083dbc172e baixado=9ba4107e89eb7e1a4801ea2522f4a01218c6e80b06e9664f08b4de083dbc172e'
+sha256 local=9ba4107e89eb7e1a4801ea2522f4a01218c6e80b06e9664f08b4de083dbc172e baixado=9ba4107e89eb7e1a4801ea2522f4a01218c6e80b06e9664f08b4de083dbc172e
+### resultado: passou 

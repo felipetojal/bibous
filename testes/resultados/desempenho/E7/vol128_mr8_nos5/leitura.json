@@ -1,0 +1,38 @@
+{
+  "all": {
+    "bytes": 1006632960,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 82.00865833333337,
+    "latency_ms_max": 820.142,
+    "latency_ms_p50": 63.43,
+    "latency_ms_p95": 156.2539,
+    "ok": 120,
+    "ops": 120,
+    "ops_per_s": 3.309935465542239,
+    "success_rate": 1,
+    "throughput_MBps": 27.765751125731352
+  },
+  "client_cpu_s": 7.120799,
+  "clients": 1,
+  "elapsed_s": 36.254483282,
+  "encrypted": false,
+  "label": "",
+  "op": "read",
+  "read": {
+    "bytes": 1006632960,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 82.00865833333337,
+    "latency_ms_max": 820.142,
+    "latency_ms_p50": 63.43,
+    "latency_ms_p95": 156.2539,
+    "ok": 120,
+    "ops": 120,
+    "ops_per_s": 3.309935465542239,
+    "success_rate": 1,
+    "throughput_MBps": 27.765751125731352
+  },
+  "run": "bm5py9",
+  "size_bytes": 1048576
+}

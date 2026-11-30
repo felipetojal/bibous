@@ -99,22 +99,30 @@ func validatePlacement(i int, b *mpb.BlockPlacement) error {
 	if raw, err := hex.DecodeString(b.GetSha256()); err != nil || len(raw) != sha256.Size {
 		return fmt.Errorf("bloco %d: hash inválido", i)
 	}
-	if len(b.GetReplicas()) == 0 {
-		return fmt.Errorf("bloco %d: nenhuma réplica disponível", i)
-	}
-	for _, r := range b.GetReplicas() {
-		if r.GetAddress() == "" || r.GetNodeId() == "" {
-			return fmt.Errorf("bloco %d: réplica sem node_id ou endereço (nó desconhecido pelo mestre?)", i)
-		}
+	if len(knownReplicas(b.GetReplicas())) == 0 {
+		return fmt.Errorf("bloco %d: nenhuma réplica com endereço conhecido pelo mestre (nós fora do ar ou ainda não registrados)", i)
 	}
 	return nil
+}
+
+// knownReplicas descarta réplicas sem endereço. Isso acontece logo após o
+// mestre reiniciar: o mapa de blocos é persistente, mas o registro de nós
+// não, e cada nó só volta a ter endereço quando se registra de novo.
+func knownReplicas(in []*mpb.NodeEndpoint) []*mpb.NodeEndpoint {
+	out := make([]*mpb.NodeEndpoint, 0, len(in))
+	for _, r := range in {
+		if r.GetAddress() != "" && r.GetNodeId() != "" {
+			out = append(out, r)
+		}
+	}
+	return out
 }
 
 // uniqueReplicas remove réplicas repetidas (mesmo nó ou mesmo endereço).
 func uniqueReplicas(in []*mpb.NodeEndpoint) []*mpb.NodeEndpoint {
 	seen := make(map[string]bool, len(in)*2)
 	out := make([]*mpb.NodeEndpoint, 0, len(in))
-	for _, r := range in {
+	for _, r := range knownReplicas(in) {
 		if seen["id:"+r.GetNodeId()] || seen["addr:"+r.GetAddress()] {
 			continue
 		}

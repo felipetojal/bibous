@@ -1,0 +1,38 @@
+{
+  "all": {
+    "bytes": 125829120,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 192.15583333333336,
+    "latency_ms_max": 255.117,
+    "latency_ms_p50": 193.36,
+    "latency_ms_p95": 249.30515,
+    "ok": 12,
+    "ops": 12,
+    "ops_per_s": 15.99154326680142,
+    "success_rate": 1,
+    "throughput_MBps": 167.68348472529567
+  },
+  "client_cpu_s": 0.866191,
+  "clients": 4,
+  "elapsed_s": 0.750396619,
+  "encrypted": false,
+  "label": "cifra=sem",
+  "op": "read",
+  "read": {
+    "bytes": 125829120,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 192.15583333333336,
+    "latency_ms_max": 255.117,
+    "latency_ms_p50": 193.36,
+    "latency_ms_p95": 249.30515,
+    "ok": 12,
+    "ops": 12,
+    "ops_per_s": 15.99154326680142,
+    "success_rate": 1,
+    "throughput_MBps": 167.68348472529567
+  },
+  "run": "bdre5r",
+  "size_bytes": 10485760
+}

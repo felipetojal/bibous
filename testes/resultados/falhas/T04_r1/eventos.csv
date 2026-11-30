@@ -1,0 +1,7 @@
+ts_unix_ms,quando,evento
+1796053541266,2026-11-30T12:45:41-0300,"conjunto base gravado (36 arquivos, 56 MiB)"
+1796053541410,2026-11-30T12:45:41-0300,"FALHA: 5 cópias de blocos corrompidas (posição 1)"
+1796053541426,2026-11-30T12:45:41-0300,"leitura de todos os arquivos de /base"
+1796053541957,2026-11-30T12:45:41-0300,"leitura concluída: 36/36 corretos"
+1796053550191,2026-11-30T12:45:50-0300,"cópias corrompidas substituídas e réplicas restabelecidas"
+1796053550720,2026-11-30T12:45:50-0300,"verificação final: base=36/36 carga=sem carga"

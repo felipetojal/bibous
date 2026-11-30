@@ -1,0 +1,18 @@
+### F08 — Listar diretório
+### esperado: mostra arquivos e subdiretórios
+### início: 2026-11-30T13:53:53-0300
+
++ /home/claude/b2/bin/client -q mkdir -p /f08/sub
+diretório criado /f08/sub
++ gerar /tmp/bibous-testes-13374/a 10
++ head -c 10 /dev/urandom
++ /home/claude/b2/bin/client -q put /tmp/bibous-testes-13374/a /f08/arq
+enviado /tmp/bibous-testes-13374/a -> /f08/arq (10 B, 1 blocos, 3 réplicas) em 25ms
++ /home/claude/b2/bin/client -q ls /f08
++ tee /tmp/bibous-testes-13374/ls
+TIPO  TAMANHO  RÉPLICAS  ESTADO   MODIFICADO        CAMINHO
+d     -        -         -        -                 /f08/sub/
+-     10 B     3         íntegro  2026-11-30 13:53  /f08/arq
++ grep -q /f08/sub/ /tmp/bibous-testes-13374/ls
++ grep -q /f08/arq /tmp/bibous-testes-13374/ls
+### resultado: passou 

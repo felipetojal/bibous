@@ -1,0 +1,38 @@
+{
+  "all": {
+    "bytes": 1071644672,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 57.03316634050889,
+    "latency_ms_max": 128.781,
+    "latency_ms_p50": 55.3185,
+    "latency_ms_p95": 91.59934999999997,
+    "ok": 1022,
+    "ops": 1022,
+    "ops_per_s": 126.92256835964957,
+    "success_rate": 1,
+    "throughput_MBps": 133.0879590402879
+  },
+  "client_cpu_s": 8.188703,
+  "clients": 8,
+  "elapsed_s": 8.052153476,
+  "encrypted": false,
+  "label": "clientes=8",
+  "op": "read",
+  "read": {
+    "bytes": 1071644672,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 57.03316634050889,
+    "latency_ms_max": 128.781,
+    "latency_ms_p50": 55.3185,
+    "latency_ms_p95": 91.59934999999997,
+    "ok": 1022,
+    "ops": 1022,
+    "ops_per_s": 126.92256835964957,
+    "success_rate": 1,
+    "throughput_MBps": 133.0879590402879
+  },
+  "run": "dp30v7",
+  "size_bytes": 1048576
+}

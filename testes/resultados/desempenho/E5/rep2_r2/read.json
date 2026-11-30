@@ -1,0 +1,38 @@
+{
+  "all": {
+    "bytes": 125829120,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 231.32925,
+    "latency_ms_max": 332.86,
+    "latency_ms_p50": 215.5555,
+    "latency_ms_p95": 320.3937,
+    "ok": 12,
+    "ops": 12,
+    "ops_per_s": 14.255476722505291,
+    "success_rate": 1,
+    "throughput_MBps": 149.4795075977771
+  },
+  "client_cpu_s": 0.853928,
+  "clients": 4,
+  "elapsed_s": 0.84178174,
+  "encrypted": false,
+  "label": "replicas=2",
+  "op": "read",
+  "read": {
+    "bytes": 125829120,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 231.32925,
+    "latency_ms_max": 332.86,
+    "latency_ms_p50": 215.5555,
+    "latency_ms_p95": 320.3937,
+    "ok": 12,
+    "ops": 12,
+    "ops_per_s": 14.255476722505291,
+    "success_rate": 1,
+    "throughput_MBps": 149.4795075977771
+  },
+  "run": "drfwrt",
+  "size_bytes": 10485760
+}

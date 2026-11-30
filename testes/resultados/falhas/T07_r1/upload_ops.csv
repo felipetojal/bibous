@@ -1,0 +1,2 @@
+start_unix_ms,client,op,path,bytes,latency_ms,ok,err_class,err
+1796054265935,0,write,/grande/g-c000-000001,629145600,4789.747,false,indisponivel,"upload de /tmp/bench-g-c0-in: bloco 47: nó storage-3 (127.0.0.1:8083): rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:8083: connect: connection refused"""

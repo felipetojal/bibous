@@ -1,0 +1,20 @@
+### F01 — Nós se registram sozinhos no mestre
+### esperado: 5 nós vivos
+### início: 2026-11-30T13:53:51-0300
+
++ /home/claude/b2/bin/client -q status
+NÓ         ENDEREÇO        MÁQUINA/DISCO      ESTADO  LIVRE     TOTAL     ÚLTIMO HEARTBEAT
+storage-1  127.0.0.1:8081  maquina-1/disco-1  vivo    10.0 GiB  10.0 GiB  1s atrás
+storage-2  127.0.0.1:8082  maquina-2/disco-1  vivo    10.0 GiB  10.0 GiB  1s atrás
+storage-3  127.0.0.1:8083  maquina-3/disco-1  vivo    10.0 GiB  10.0 GiB  1s atrás
+storage-4  127.0.0.1:8084  maquina-4/disco-1  vivo    10.0 GiB  10.0 GiB  1s atrás
+storage-5  127.0.0.1:8085  maquina-5/disco-1  vivo    10.0 GiB  10.0 GiB  1s atrás
+
+arquivos: 0 íntegros, 0 sub-replicados, 0 indisponíveis; 0 uploads pendentes
+++ vivos
+++ /home/claude/b2/bin/client -q status
+++ awk '$4=="vivo"'
+++ wc -l
+++ tr -d ' '
++ [[ 5 == \5 ]]
+### resultado: passou 

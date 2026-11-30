@@ -1,0 +1,6 @@
+ts_unix_ms,quando,evento
+1796053069704,2026-11-30T12:37:49-0300,"conjunto base gravado (36 arquivos, 56 MiB)"
+1796053079731,2026-11-30T12:37:59-0300,"FALHA: kill -9 storage-2"
+1796053096213,2026-11-30T12:38:16-0300,"mestre declarou storage-2 morto"
+1796053135290,2026-11-30T12:38:55-0300,"replicação restabelecida (status sem sub-replicados)"
+1796053141278,2026-11-30T12:39:01-0300,"verificação final: base=36/36 carga=57/57"

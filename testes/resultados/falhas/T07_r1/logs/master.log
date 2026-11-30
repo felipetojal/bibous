@@ -1,0 +1,16 @@
+2026/11/30 12:57:41 mestre iniciado endereço=127.0.0.1:50051 dados=/home/claude/b2/cluster/data/master recuperação_via_mestre=true
+2026/11/30 12:57:59 replica repaired file=/base/b1-c000-000020 block=6c48d89283f008d744294583b03693ba destination=storage-5
+2026/11/30 12:57:59 replica repaired file=/base/b1-c000-000028 block=5ffe261fcf4c91bf7dd92757161122e8 destination=storage-1
+2026/11/30 12:58:02 replica repaired file=/base/b1-c001-000003 block=cb0826d052f47fe11a27cda2805f37ec destination=storage-5
+2026/11/30 12:58:02 replica repaired file=/base/b1-c001-000016 block=3d5652991f7847e6b07fa33969b08cc4 destination=storage-2
+2026/11/30 12:58:05 node dead node_id=storage-3
+2026/11/30 12:58:05 replica repaired file=/base/b1-c001-000023 block=d319e03053e495e5bced9f7c5e502e4d destination=storage-4
+2026/11/30 12:58:05 replica repaired file=/base/b1-c001-000027 block=a2137831517b6a716ed451159bb862dc destination=storage-4
+2026/11/30 12:58:08 replica repaired file=/base/b1-c001-000031 block=8427176b3c3a3f1e47d4f89f5bc5c2e0 destination=storage-1
+2026/11/30 12:58:08 replica repaired file=/base/b1-c002-000004 block=f8b9175bef0484529a8e16b742b5aca3 destination=storage-5
+2026/11/30 12:58:11 replica repaired file=/base/b1-c002-000005 block=68ce41a40d634c293e5cfe8cc9da08fd destination=storage-2
+2026/11/30 12:58:11 replica repaired file=/base/b1-c002-000009 block=9a7a5b7d78697e2105a93548c7f7f965 destination=storage-2
+2026/11/30 12:58:14 replica repaired file=/base/b1-c002-000013 block=1a20e14aa95bca6319221b0baf7a9a80 destination=storage-2
+2026/11/30 12:58:14 replica repaired file=/base/b1-c002-000021 block=b2bb999d122bef298607d04694a7a7e8 destination=storage-1
+2026/11/30 12:58:17 replica repaired file=/base/b1-c003-000007 block=1776c9e797a246ecb4ae510b3ba21096 destination=storage-1
+2026/11/30 12:58:17 replica repaired file=/base/b1-c003-000010 block=77db98612eefb2d40e31d6e666108e8e destination=storage-1

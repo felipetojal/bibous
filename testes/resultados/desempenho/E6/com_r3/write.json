@@ -1,0 +1,38 @@
+{
+  "all": {
+    "bytes": 125829120,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 1069.1115,
+    "latency_ms_max": 1200.438,
+    "latency_ms_p50": 1069.8725,
+    "latency_ms_p95": 1196.5407,
+    "ok": 12,
+    "ops": 12,
+    "ops_per_s": 3.4847390560342655,
+    "success_rate": 1,
+    "throughput_MBps": 36.54013740420186
+  },
+  "client_cpu_s": 1.398762,
+  "clients": 4,
+  "elapsed_s": 3.443586394,
+  "encrypted": true,
+  "label": "cifra=com",
+  "op": "write",
+  "run": "ah771i",
+  "size_bytes": 10485760,
+  "write": {
+    "bytes": 125829120,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 1069.1115,
+    "latency_ms_max": 1200.438,
+    "latency_ms_p50": 1069.8725,
+    "latency_ms_p95": 1196.5407,
+    "ok": 12,
+    "ops": 12,
+    "ops_per_s": 3.4847390560342655,
+    "success_rate": 1,
+    "throughput_MBps": 36.54013740420186
+  }
+}

@@ -1,0 +1,29 @@
+### F17 — Criptografia AES-256-GCM no cliente
+### esperado: nós sem texto claro; chave errada falha
+### início: 2026-11-30T13:53:55-0300
+
++ local K=0123456789abcdef0123456789abcdef
++ /home/claude/b2/bin/client -q mkdir -p /f17
+diretório criado /f17
++ yes TEXTO-CLARO-BIBOUS
++ head -c 200000
++ /home/claude/b2/bin/client -q -key 0123456789abcdef0123456789abcdef put /tmp/bibous-testes-13374/claro /f17/s
+enviado /tmp/bibous-testes-13374/claro -> /f17/s (195.3 KiB, 1 blocos, 3 réplicas) em 40ms
++ local bid
+++ /home/claude/b2/bin/client -q stat /f17/s
+++ awk '/^  0/ {print $2}'
++ bid=502b81c82f6e58bd16f79779b9f7355e
++ local hits
+++ grep -l TEXTO-CLARO-BIBOUS /home/claude/b2/cluster/data/storage-3/502b81c82f6e58bd16f79779b9f7355e-v1.blk /home/claude/b2/cluster/data/storage-4/502b81c82f6e58bd16f79779b9f7355e-v1.blk /home/claude/b2/cluster/data/storage-5/502b81c82f6e58bd16f79779b9f7355e-v1.blk
+++ wc -l
+++ tr -d ' '
++ hits=0
++ echo 'cópias do bloco com texto claro: 0'
+cópias do bloco com texto claro: 0
++ [[ 0 == 0 ]]
++ /home/claude/b2/bin/client -q -key 0123456789abcdef0123456789abcdef get /f17/s /tmp/bibous-testes-13374/dec
+baixado /f17/s -> /tmp/bibous-testes-13374/dec (195.3 KiB) em 7ms, hash conferido
++ cmp /tmp/bibous-testes-13374/claro /tmp/bibous-testes-13374/dec
++ /home/claude/b2/bin/client -q -key XXXXXXXXXXabcdef0123456789abcdef get /f17/s /tmp/bibous-testes-13374/x
+erro: download de /f17/s: bloco 0: falha ao decifrar (chave errada ou bloco adulterado)
+### resultado: passou 

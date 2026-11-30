@@ -1,0 +1,97 @@
+### F10 — Replicação sem repetição de nó/máquina
+### esperado: 3 réplicas distintas por bloco
+### início: 2026-11-30T13:53:53-0300
+
++ /home/claude/b2/bin/client -q mkdir -p /f10
+diretório criado /f10
++ gerar /tmp/bibous-testes-13374/a 10485760
++ head -c 10485760 /dev/urandom
++ /home/claude/b2/bin/client -q put /tmp/bibous-testes-13374/a /f10/a
+enviado /tmp/bibous-testes-13374/a -> /f10/a (10.0 MiB, 3 blocos, 3 réplicas) em 446ms
++ /home/claude/b2/bin/client -q stat /f10/a
+caminho:     /f10/a
+tamanho:     10.0 MiB (10485760 bytes armazenados)
+sha256:      781229d5ae4147504bf7c9e6a386b40fc68468858ec6a0af9e0b79074cbb073e
+estado:      íntegro
+replicação:  3
+criado:      2026-11-30 13:53
+modificado:  2026-11-30 13:53
+blocos:      3
+  #  BLOCO                             VERSÃO  TAMANHO  RÉPLICAS
+  0  622f5dfc985f12be004de42073602827  1       4.0 MiB  storage-1@127.0.0.1:8081, storage-2@127.0.0.1:8082, storage-3@127.0.0.1:8083
+  1  71203ec5f60105e3024f850ed4ce8ebf  1       4.0 MiB  storage-4@127.0.0.1:8084, storage-5@127.0.0.1:8085, storage-6@127.0.0.1:8086
+  2  b4e43eb2eb30fa5c31019c70a0682e7c  1       2.0 MiB  storage-1@127.0.0.1:8081, storage-2@127.0.0.1:8082, storage-3@127.0.0.1:8083
++ local ruim=0
++ read -r linha
+++ replicas_de /f10/a
+++ /home/claude/b2/bin/client -q stat /f10/a
+++ awk '/^  [0-9]/'
+++ read -r l
+++ echo '0  622f5dfc985f12be004de42073602827  1       4.0 MiB  storage-1@127.0.0.1:8081, storage-2@127.0.0.1:8082, storage-3@127.0.0.1:8083'
+++ grep -oE 'storage-[0-9]+@[0-9.:]+'
+++ tr '\n' ' '
+++ echo
+++ read -r l
++ local n
+++ echo '1  71203ec5f60105e3024f850ed4ce8ebf  1       4.0 MiB  storage-4@127.0.0.1:8084, storage-5@127.0.0.1:8085, storage-6@127.0.0.1:8086'
+++ grep -oE 'storage-[0-9]+@[0-9.:]+'
+++ echo 'storage-1@127.0.0.1:8081 storage-2@127.0.0.1:8082 storage-3@127.0.0.1:8083'
+++ tr ' ' '\n'
+++ grep -c storage
+++ tr '\n' ' '
++ n=3
++ local u
+++ echo
+++ read -r l
+++ echo '2  b4e43eb2eb30fa5c31019c70a0682e7c  1       2.0 MiB  storage-1@127.0.0.1:8081, storage-2@127.0.0.1:8082, storage-3@127.0.0.1:8083'
+++ grep -oE 'storage-[0-9]+@[0-9.:]+'
+++ echo 'storage-1@127.0.0.1:8081 storage-2@127.0.0.1:8082 storage-3@127.0.0.1:8083'
+++ tr '\n' ' '
+++ tr ' ' '\n'
+++ grep storage
+++ cut -d@ -f1
+++ sort -u
+++ wc -l
+++ echo
+++ read -r l
+++ tr -d ' '
++ u=3
++ [[ 3 == \3 ]]
++ [[ 3 == \3 ]]
++ read -r linha
++ local n
+++ echo 'storage-4@127.0.0.1:8084 storage-5@127.0.0.1:8085 storage-6@127.0.0.1:8086'
+++ tr ' ' '\n'
+++ grep -c storage
++ n=3
++ local u
+++ echo 'storage-4@127.0.0.1:8084 storage-5@127.0.0.1:8085 storage-6@127.0.0.1:8086'
+++ cut -d@ -f1
+++ sort -u
+++ tr ' ' '\n'
+++ grep storage
+++ wc -l
+++ tr -d ' '
++ u=3
++ [[ 3 == \3 ]]
++ [[ 3 == \3 ]]
++ read -r linha
++ local n
+++ echo 'storage-1@127.0.0.1:8081 storage-2@127.0.0.1:8082 storage-3@127.0.0.1:8083'
+++ tr ' ' '\n'
+++ grep -c storage
++ n=3
++ local u
+++ echo 'storage-1@127.0.0.1:8081 storage-2@127.0.0.1:8082 storage-3@127.0.0.1:8083'
+++ cut -d@ -f1
+++ tr ' ' '\n'
+++ sort -u
+++ grep storage
+++ wc -l
+++ tr -d ' '
++ u=3
++ [[ 3 == \3 ]]
++ [[ 3 == \3 ]]
++ read -r linha
++ [[ 0 == 0 ]]
+### resultado: passou 

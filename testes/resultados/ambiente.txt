@@ -1,0 +1,15 @@
+data: 2026-11-30T12:58:26-0300
+host: Linux vm 6.18.44-fc-v880 #1 SMP PREEMPT_DYNAMIC @0 x86_64 x86_64 x86_64 GNU/Linux
+cpu:  Intel(R) Xeon(R) Processor @ 2.10GHz x 2 núcleos
+memória: 7.8 GiB
+disco (sistema de arquivos dos dados): /dev/vda        252G   14G   28G  34% /
+go: go version go1.26.0 linux/amd64 (compilado a partir do código-fonte oficial)
+python: Python 3.13.18
+
+--- vazão bruta do disco (dd, 1 GiB, com fsync)
+1073741824 bytes (1.1 GB, 1.0 GiB) copied, 1.35218 s, 794 MB/s
+--- leitura do disco (dd, cache descartado se possível)
+1073741824 bytes (1.1 GB, 1.0 GiB) copied, 0.357273 s, 3.0 GB/s
+--- rede: todos os processos rodam na mesma máquina (interface loopback)
+(ping indisponível)
+vazão TCP loopback (1 GiB, Python): 2649 MB/s

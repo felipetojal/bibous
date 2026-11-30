@@ -1,0 +1,108 @@
+ts_unix_ms,alive,suspect,dead,draining,healthy,under_replicated,unavailable,pending,nodes,error
+1796053900470,5,0,0,0,36,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053900720,5,0,0,0,38,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053900970,5,0,0,0,38,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053901221,5,0,0,0,39,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053901471,5,0,0,0,39,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053901720,5,0,0,0,39,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053901971,5,0,0,0,40,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053902220,5,0,0,0,40,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053902471,5,0,0,0,40,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053902721,5,0,0,0,41,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053902970,5,0,0,0,41,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053903220,5,0,0,0,41,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053903471,5,0,0,0,41,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053903720,5,0,0,0,41,0,0,1,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053903970,5,0,0,0,43,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053904220,5,0,0,0,43,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053904470,5,0,0,0,43,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053904724,5,0,0,0,43,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053904970,5,0,0,0,43,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053905221,5,0,0,0,43,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053905470,5,0,0,0,43,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053905721,5,0,0,0,43,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053905970,5,0,0,0,44,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053906221,5,0,0,0,44,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053906470,5,0,0,0,45,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053906720,5,0,0,0,45,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053906971,5,0,0,0,45,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053907220,5,0,0,0,46,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053907471,5,0,0,0,46,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053907720,5,0,0,0,46,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053907970,5,0,0,0,46,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053908220,5,0,0,0,46,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053908470,5,0,0,0,46,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053908721,5,0,0,0,46,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053908970,5,0,0,0,46,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053909220,5,0,0,0,46,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053909470,5,0,0,0,46,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053909720,5,0,0,0,46,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053909971,5,0,0,0,46,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053910221,5,0,0,0,47,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053910470,5,0,0,0,47,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053910720,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053910970,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053911221,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053911470,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053911721,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053911970,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053912220,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053912470,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053912720,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053912970,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053913220,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053913470,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053913720,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053913971,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053914220,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053914470,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053914721,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053914970,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053915220,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053915471,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053915720,,,,,,,,,,"consultar estado do cluster: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053915970,2,0,0,0,0,38,9,0,storage-1=ALIVE;storage-5=ALIVE,
+1796053916221,5,0,0,0,47,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053916470,5,0,0,0,47,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053916720,5,0,0,0,47,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053916970,5,0,0,0,48,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053917220,5,0,0,0,48,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053917470,5,0,0,0,48,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053917720,5,0,0,0,48,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053917970,5,0,0,0,49,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053918221,5,0,0,0,49,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053918470,5,0,0,0,49,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053918720,5,0,0,0,49,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053918970,5,0,0,0,49,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053919220,5,0,0,0,49,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053919470,5,0,0,0,49,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053919720,5,0,0,0,49,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053919970,5,0,0,0,49,0,0,1,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053920220,5,0,0,0,50,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053920471,5,0,0,0,50,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053920720,5,0,0,0,50,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053920970,5,0,0,0,50,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053921220,5,0,0,0,50,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053921470,5,0,0,0,50,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053921721,5,0,0,0,50,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053921970,5,0,0,0,51,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053922220,5,0,0,0,52,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053922470,5,0,0,0,52,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053922721,5,0,0,0,53,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053922971,5,0,0,0,53,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053923220,5,0,0,0,53,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053923470,5,0,0,0,53,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053923720,5,0,0,0,54,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053923970,5,0,0,0,55,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053924220,5,0,0,0,55,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053924471,5,0,0,0,55,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053924720,5,0,0,0,55,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053924970,5,0,0,0,55,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053925220,5,0,0,0,55,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053925470,5,0,0,0,56,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053925720,5,0,0,0,56,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053925970,5,0,0,0,56,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053926220,5,0,0,0,56,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053926470,5,0,0,0,56,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053926720,5,0,0,0,56,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,
+1796053926970,5,0,0,0,56,0,0,0,storage-1=ALIVE;storage-2=ALIVE;storage-3=ALIVE;storage-4=ALIVE;storage-5=ALIVE,

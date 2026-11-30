@@ -1,0 +1,38 @@
+{
+  "all": {
+    "bytes": 22634496,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 5.01830817951502,
+    "latency_ms_max": 30.127,
+    "latency_ms_p50": 4.6555,
+    "latency_ms_p95": 8.6055,
+    "ok": 5526,
+    "ops": 5526,
+    "ops_per_s": 690.368294075765,
+    "success_rate": 1,
+    "throughput_MBps": 2.8277485325343332
+  },
+  "client_cpu_s": 8.268486000000001,
+  "clients": 4,
+  "elapsed_s": 8.004423215,
+  "encrypted": false,
+  "label": "tamanho=4KiB",
+  "op": "read",
+  "read": {
+    "bytes": 22634496,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 5.01830817951502,
+    "latency_ms_max": 30.127,
+    "latency_ms_p50": 4.6555,
+    "latency_ms_p95": 8.6055,
+    "ok": 5526,
+    "ops": 5526,
+    "ops_per_s": 690.368294075765,
+    "success_rate": 1,
+    "throughput_MBps": 2.8277485325343332
+  },
+  "run": "fk2z3l",
+  "size_bytes": 4096
+}

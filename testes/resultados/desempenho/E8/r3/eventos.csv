@@ -1,0 +1,4 @@
+ts_unix_ms,quando,evento
+1796055808941,2026-11-30T13:23:28-0300,"nó storage-6 iniciado"
+1796055809323,2026-11-30T13:23:29-0300,"storage-6 descoberto (vivo no mestre)"
+1796055809363,2026-11-30T13:23:29-0300,"storage-6 recebeu o primeiro bloco"

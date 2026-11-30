@@ -1,0 +1,25 @@
+### F11 — Fator de replicação configurável
+### esperado: -replicas 2 gera 2 réplicas
+### início: 2026-11-30T13:53:54-0300
+
++ /home/claude/b2/bin/client -q mkdir -p /f11
+diretório criado /f11
++ gerar /tmp/bibous-testes-13374/a 100
++ head -c 100 /dev/urandom
++ /home/claude/b2/bin/client -q -replicas 2 put /tmp/bibous-testes-13374/a /f11/r2
+enviado /tmp/bibous-testes-13374/a -> /f11/r2 (100 B, 1 blocos, 2 réplicas) em 21ms
++ /home/claude/b2/bin/client -q stat /f11/r2
++ grep -q '^replicação:  2'
+++ replicas_de /f11/r2
+++ wc -w
+++ /home/claude/b2/bin/client -q stat /f11/r2
+++ tr -d ' '
+++ awk '/^  [0-9]/'
+++ read -r l
+++ echo '0  bb204d755d5ab12d3ef4d0feeb9f62b1  1       100 B    storage-1@127.0.0.1:8081, storage-2@127.0.0.1:8082'
+++ grep -oE 'storage-[0-9]+@[0-9.:]+'
+++ tr '\n' ' '
+++ echo
+++ read -r l
++ [[ 2 == 2 ]]
+### resultado: passou 

@@ -1,0 +1,79 @@
+### F21 — Drain de um nó
+### esperado: não recebe réplicas novas e é esvaziado
+### início: 2026-11-30T13:54:00-0300
+
++ /home/claude/b2/bin/client -q mkdir -p /f21
+diretório criado /f21
++ gerar /tmp/bibous-testes-13374/a 8388608
++ head -c 8388608 /dev/urandom
++ /home/claude/b2/bin/client -q put /tmp/bibous-testes-13374/a /f21/a
+enviado /tmp/bibous-testes-13374/a -> /f21/a (8.0 MiB, 2 blocos, 3 réplicas) em 389ms
++ local alvo
+++ replicas_de /f21/a
+++ head -1
+++ awk '{print $1}'
+++ cut -d@ -f1
+++ read -r l
+++ /home/claude/b2/bin/client -q stat /f21/a
+++ awk '/^  [0-9]/'
+++ echo '0  0c2520e47e7d65fbc155f30c2db09df7  1       4.0 MiB  storage-6@127.0.0.1:8086, storage-1@127.0.0.1:8081, storage-2@127.0.0.1:8082'
+++ grep -oE 'storage-[0-9]+@[0-9.:]+'
+++ tr '\n' ' '
+++ echo
+++ read -r l
+++ echo '1  0ebb4ebb7afc224e042236b41d866496  1       4.0 MiB  storage-6@127.0.0.1:8086, storage-1@127.0.0.1:8081, storage-2@127.0.0.1:8082'
+++ tr '\n' ' '
+++ grep -oE 'storage-[0-9]+@[0-9.:]+'
+++ echo
++ alvo=storage-6
++ /home/claude/b2/bin/client -q drain storage-6
+nó storage-6 em drenagem: não recebe novas réplicas e o mestre copiará seus blocos
++ gerar /tmp/bibous-testes-13374/b 8388608
++ head -c 8388608 /dev/urandom
++ /home/claude/b2/bin/client -q put /tmp/bibous-testes-13374/b /f21/b
+enviado /tmp/bibous-testes-13374/b -> /f21/b (8.0 MiB, 2 blocos, 3 réplicas) em 451ms
++ replicas_de /f21/b
++ grep -q storage-6@
++ /home/claude/b2/bin/client -q stat /f21/b
++ awk '/^  [0-9]/'
++ read -r l
++ echo '0  57bd1f925beb5ff8a4ad4f52046404f0  1       4.0 MiB  storage-4@127.0.0.1:8084, storage-5@127.0.0.1:8085, storage-3@127.0.0.1:8083'
++ grep -oE 'storage-[0-9]+@[0-9.:]+'
++ tr '\n' ' '
++ echo
++ read -r l
++ echo '1  81b074eaa88bb6e967a4fabd06aaa771  1       4.0 MiB  storage-4@127.0.0.1:8084, storage-5@127.0.0.1:8085, storage-1@127.0.0.1:8081'
++ grep -oE 'storage-[0-9]+@[0-9.:]+'
++ tr '\n' ' '
++ echo
++ read -r l
++ sleep 12
++ /home/claude/b2/bin/client -q stat /f21/a
+caminho:     /f21/a
+tamanho:     8.0 MiB (8388608 bytes armazenados)
+sha256:      54bf934be33520caa2e10ea94c280dd56f341dc30ade0911353c2ceaa77e6e92
+estado:      íntegro
+replicação:  3
+criado:      2026-11-30 13:54
+modificado:  2026-11-30 13:54
+blocos:      2
+  #  BLOCO                             VERSÃO  TAMANHO  RÉPLICAS
+  0  0c2520e47e7d65fbc155f30c2db09df7  1       4.0 MiB  storage-1@127.0.0.1:8081, storage-2@127.0.0.1:8082, storage-5@127.0.0.1:8085
+  1  0ebb4ebb7afc224e042236b41d866496  1       4.0 MiB  storage-1@127.0.0.1:8081, storage-2@127.0.0.1:8082, storage-4@127.0.0.1:8084
++ replicas_de /f21/a
++ grep -q storage-6@
++ /home/claude/b2/bin/client -q stat /f21/a
++ read -r l
++ awk '/^  [0-9]/'
++ echo '0  0c2520e47e7d65fbc155f30c2db09df7  1       4.0 MiB  storage-1@127.0.0.1:8081, storage-2@127.0.0.1:8082, storage-5@127.0.0.1:8085'
++ grep -oE 'storage-[0-9]+@[0-9.:]+'
++ tr '\n' ' '
++ echo
++ read -r l
++ echo '1  0ebb4ebb7afc224e042236b41d866496  1       4.0 MiB  storage-1@127.0.0.1:8081, storage-2@127.0.0.1:8082, storage-4@127.0.0.1:8084'
++ grep -oE 'storage-[0-9]+@[0-9.:]+'
++ tr '\n' ' '
++ echo
++ read -r l
++ DETALHE='drenado: storage-6'
+### resultado: passou drenado: storage-6

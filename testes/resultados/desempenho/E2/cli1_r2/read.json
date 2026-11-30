@@ -1,0 +1,38 @@
+{
+  "all": {
+    "bytes": 590348288,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 11.541744227353458,
+    "latency_ms_max": 31.632,
+    "latency_ms_p50": 11.125,
+    "latency_ms_p95": 15.143099999999997,
+    "ok": 563,
+    "ops": 563,
+    "ops_per_s": 70.294283481857,
+    "success_rate": 1,
+    "throughput_MBps": 73.70889859627168
+  },
+  "client_cpu_s": 4.910705,
+  "clients": 1,
+  "elapsed_s": 8.009186126,
+  "encrypted": false,
+  "label": "clientes=1",
+  "op": "read",
+  "read": {
+    "bytes": 590348288,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 11.541744227353458,
+    "latency_ms_max": 31.632,
+    "latency_ms_p50": 11.125,
+    "latency_ms_p95": 15.143099999999997,
+    "ok": 563,
+    "ops": 563,
+    "ops_per_s": 70.294283481857,
+    "success_rate": 1,
+    "throughput_MBps": 73.70889859627168
+  },
+  "run": "g2ich4",
+  "size_bytes": 1048576
+}

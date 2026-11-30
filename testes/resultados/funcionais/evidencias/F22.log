@@ -1,0 +1,82 @@
+### F22 — Persistência dos metadados (reinício do mestre)
+### esperado: árvore e arquivos intactos
+### início: 2026-11-30T13:54:13-0300
+
++ /home/claude/b2/bin/client -q mkdir -p /f22
+diretório criado /f22
++ gerar /tmp/bibous-testes-13374/a 3000
++ head -c 3000 /dev/urandom
++ /home/claude/b2/bin/client -q put /tmp/bibous-testes-13374/a /f22/a
+enviado /tmp/bibous-testes-13374/a -> /f22/a (2.9 KiB, 1 blocos, 3 réplicas) em 24ms
++ local t0
+++ agora_ms
+++ python3 -c 'import time; print(int(time.time()*1000))'
++ t0=1796057653459
++ bash /home/claude/b2/scripts/local-cluster.sh restart-master
+master    pid=14987  127.0.0.1:50051  (replicação padrão: 3)
++ sleep 1
++ /home/claude/b2/bin/client -q status
+NÓ  ENDEREÇO  MÁQUINA/DISCO  ESTADO  LIVRE  TOTAL  ÚLTIMO HEARTBEAT
+
+arquivos: 0 íntegros, 0 sub-replicados, 16 indisponíveis; 0 uploads pendentes
++ /home/claude/b2/bin/client -q get /f22/a /tmp/bibous-testes-13374/cedo
+erro: metadados de /f22/a: bloco 0: nenhuma réplica com endereço conhecido pelo mestre (nós fora do ar ou ainda não registrados)
++ echo 'leitura 1 s após o reinício falhou'
+leitura 1 s após o reinício falhou
++ esperar_vivos 6 30
++ local n=6 limite=30 i
++ (( i = 0 ))
++ (( i < limite * 4 ))
+++ vivos
+++ /home/claude/b2/bin/client -q status
+++ awk '$4=="vivo"'
+++ wc -l
+++ tr -d ' '
++ [[ 0 -ge 6 ]]
++ sleep 0.25
++ (( i++ ))
++ (( i < limite * 4 ))
+++ vivos
+++ awk '$4=="vivo"'
+++ /home/claude/b2/bin/client -q status
+++ tr -d ' '
+++ wc -l
++ [[ 0 -ge 6 ]]
++ sleep 0.25
++ (( i++ ))
++ (( i < limite * 4 ))
+++ vivos
+++ /home/claude/b2/bin/client -q status
+++ awk '$4=="vivo"'
+++ wc -l
+++ tr -d ' '
++ [[ 1 -ge 6 ]]
++ sleep 0.25
++ (( i++ ))
++ (( i < limite * 4 ))
+++ vivos
+++ /home/claude/b2/bin/client -q status
+++ awk '$4=="vivo"'
+++ wc -l
+++ tr -d ' '
++ [[ 5 -ge 6 ]]
++ sleep 0.25
++ (( i++ ))
++ (( i < limite * 4 ))
+++ vivos
+++ /home/claude/b2/bin/client -q status
+++ awk '$4=="vivo"'
+++ wc -l
+++ tr -d ' '
++ [[ 6 -ge 6 ]]
++ return 0
+++ agora_ms
+++ python3 -c 'import time; print(int(time.time()*1000))'
++ echo 'todos os nós registrados de novo em 2610 ms'
+todos os nós registrados de novo em 2610 ms
++ /home/claude/b2/bin/client -q ls /f22
++ grep -q /f22/a
++ /home/claude/b2/bin/client -q get /f22/a /tmp/bibous-testes-13374/out
+baixado /f22/a -> /tmp/bibous-testes-13374/out (2.9 KiB) em 7ms, hash conferido
++ cmp /tmp/bibous-testes-13374/a /tmp/bibous-testes-13374/out
+### resultado: passou 

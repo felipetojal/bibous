@@ -1,0 +1,38 @@
+{
+  "all": {
+    "bytes": 125829120,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 224.53725,
+    "latency_ms_max": 327.927,
+    "latency_ms_p50": 214.775,
+    "latency_ms_p95": 295.43244999999996,
+    "ok": 12,
+    "ops": 12,
+    "ops_per_s": 13.982346879246501,
+    "success_rate": 1,
+    "throughput_MBps": 146.6155336125278
+  },
+  "client_cpu_s": 0.929333,
+  "clients": 4,
+  "elapsed_s": 0.858225025,
+  "encrypted": false,
+  "label": "replicas=4",
+  "op": "read",
+  "read": {
+    "bytes": 125829120,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 224.53725,
+    "latency_ms_max": 327.927,
+    "latency_ms_p50": 214.775,
+    "latency_ms_p95": 295.43244999999996,
+    "ok": 12,
+    "ops": 12,
+    "ops_per_s": 13.982346879246501,
+    "success_rate": 1,
+    "throughput_MBps": 146.6155336125278
+  },
+  "run": "33ypeu",
+  "size_bytes": 10485760
+}

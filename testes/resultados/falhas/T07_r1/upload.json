@@ -1,0 +1,34 @@
+{
+  "all": {
+    "bytes": 0,
+    "errors": {
+      "indisponivel": 1
+    },
+    "failed": 1,
+    "ok": 0,
+    "ops": 1,
+    "ops_per_s": 0,
+    "success_rate": 0,
+    "throughput_MBps": 0
+  },
+  "client_cpu_s": 3.092678,
+  "clients": 1,
+  "elapsed_s": 5.9204312439999995,
+  "encrypted": false,
+  "label": "",
+  "op": "write",
+  "run": "g",
+  "size_bytes": 629145600,
+  "write": {
+    "bytes": 0,
+    "errors": {
+      "indisponivel": 1
+    },
+    "failed": 1,
+    "ok": 0,
+    "ops": 1,
+    "ops_per_s": 0,
+    "success_rate": 0,
+    "throughput_MBps": 0
+  }
+}

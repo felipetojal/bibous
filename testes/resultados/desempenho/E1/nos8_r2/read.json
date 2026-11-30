@@ -1,0 +1,38 @@
+{
+  "all": {
+    "bytes": 251658240,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 399.5821250000001,
+    "latency_ms_max": 696.27,
+    "latency_ms_p50": 369.14250000000004,
+    "latency_ms_p95": 653.8566,
+    "ok": 24,
+    "ops": 24,
+    "ops_per_s": 15.613467279100584,
+    "success_rate": 1,
+    "throughput_MBps": 163.71907065650174
+  },
+  "client_cpu_s": 1.6860419999999998,
+  "clients": 8,
+  "elapsed_s": 1.53713455,
+  "encrypted": false,
+  "label": "nos=8",
+  "op": "read",
+  "read": {
+    "bytes": 251658240,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 399.5821250000001,
+    "latency_ms_max": 696.27,
+    "latency_ms_p50": 369.14250000000004,
+    "latency_ms_p95": 653.8566,
+    "ok": 24,
+    "ops": 24,
+    "ops_per_s": 15.613467279100584,
+    "success_rate": 1,
+    "throughput_MBps": 163.71907065650174
+  },
+  "run": "ev1l8v",
+  "size_bytes": 10485760
+}

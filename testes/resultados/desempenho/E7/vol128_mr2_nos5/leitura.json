@@ -1,0 +1,38 @@
+{
+  "all": {
+    "bytes": 1887436800,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 89.45756444444449,
+    "latency_ms_max": 730.175,
+    "latency_ms_p50": 67.934,
+    "latency_ms_p95": 161.6496,
+    "ok": 225,
+    "ops": 225,
+    "ops_per_s": 3.2307360788509545,
+    "success_rate": 1,
+    "throughput_MBps": 27.101378516937746
+  },
+  "client_cpu_s": 13.250753,
+  "clients": 1,
+  "elapsed_s": 69.643571777,
+  "encrypted": false,
+  "label": "",
+  "op": "read",
+  "read": {
+    "bytes": 1887436800,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 89.45756444444449,
+    "latency_ms_max": 730.175,
+    "latency_ms_p50": 67.934,
+    "latency_ms_p95": 161.6496,
+    "ok": 225,
+    "ops": 225,
+    "ops_per_s": 3.2307360788509545,
+    "success_rate": 1,
+    "throughput_MBps": 27.101378516937746
+  },
+  "run": "c3fs9i",
+  "size_bytes": 1048576
+}

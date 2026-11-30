@@ -344,7 +344,12 @@ func (s *Store) DeleteBlock(id string, version int) (err error) {
 	return s.persistBlockLocked(b)
 }
 
-type ScrubResult struct{ Checked, Corrupt uint64 }
+// ScrubResult resume uma verificação. CorruptBlocks lista todos os blocos
+// em estado CORRUPT, para que o nó possa avisar o mestre.
+type ScrubResult struct {
+	Checked, Corrupt uint64
+	CorruptBlocks    []BlockKey
+}
 
 func (s *Store) Scrub() (ScrubResult, error) {
 	s.mu.Lock()
@@ -373,6 +378,7 @@ func (s *Store) Scrub() (ScrubResult, error) {
 		}
 		if b.State == CORRUPT {
 			result.Corrupt++
+			result.CorruptBlocks = append(result.CorruptBlocks, key)
 		}
 	}
 	if changed {

@@ -1,0 +1,38 @@
+{
+  "all": {
+    "bytes": 970981376,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 30.165630669546477,
+    "latency_ms_max": 107.048,
+    "latency_ms_p50": 29.2775,
+    "latency_ms_p95": 45.061,
+    "ok": 926,
+    "ops": 926,
+    "ops_per_s": 115.50268422319557,
+    "success_rate": 1,
+    "throughput_MBps": 121.11334261202153
+  },
+  "client_cpu_s": 7.553681999999999,
+  "clients": 4,
+  "elapsed_s": 8.017129699,
+  "encrypted": false,
+  "label": "clientes=4",
+  "op": "read",
+  "read": {
+    "bytes": 970981376,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 30.165630669546477,
+    "latency_ms_max": 107.048,
+    "latency_ms_p50": 29.2775,
+    "latency_ms_p95": 45.061,
+    "ok": 926,
+    "ops": 926,
+    "ops_per_s": 115.50268422319557,
+    "success_rate": 1,
+    "throughput_MBps": 121.11334261202153
+  },
+  "run": "b390be",
+  "size_bytes": 1048576
+}
