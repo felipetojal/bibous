@@ -1,0 +1,4 @@
+ts_unix_ms,quando,evento
+1796056987963,2026-11-30T13:43:07-0300,"FALHA: kill -9 storage-2"
+1796057002082,2026-11-30T13:43:22-0300,"mestre declarou storage-2 morto"
+1796057024023,2026-11-30T13:43:44-0300,"replicação restabelecida"

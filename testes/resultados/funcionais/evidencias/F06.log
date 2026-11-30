@@ -1,0 +1,33 @@
+### F06 — Gravar e ler arquivo vazio
+### esperado: hash igual
+### início: 2026-11-30T13:53:53-0300
+
++ /home/claude/b2/bin/client -q mkdir -p /f06
+diretório criado /f06
++ roundtrip 0 /f06/vazio.bin
++ gerar /tmp/bibous-testes-13374/in 0
++ head -c 0 /dev/urandom
++ /home/claude/b2/bin/client -q put /tmp/bibous-testes-13374/in /f06/vazio.bin
+enviado /tmp/bibous-testes-13374/in -> /f06/vazio.bin (0 B, 1 blocos, 3 réplicas) em 27ms
++ /home/claude/b2/bin/client -q get /f06/vazio.bin /tmp/bibous-testes-13374/out
+baixado /f06/vazio.bin -> /tmp/bibous-testes-13374/out (0 B) em 8ms, hash conferido
+++ sha /tmp/bibous-testes-13374/in
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/in
+++ cut '-d ' -f1
+++ sha /tmp/bibous-testes-13374/out
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/out
+++ cut '-d ' -f1
++ [[ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 == \e\3\b\0\c\4\4\2\9\8\f\c\1\c\1\4\9\a\f\b\f\4\c\8\9\9\6\f\b\9\2\4\2\7\a\e\4\1\e\4\6\4\9\b\9\3\4\c\a\4\9\5\9\9\1\b\7\8\5\2\b\8\5\5 ]]
+++ sha /tmp/bibous-testes-13374/in
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/in
+++ cut '-d ' -f1
+++ sha /tmp/bibous-testes-13374/out
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/out
+++ cut '-d ' -f1
++ echo 'sha256 local=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 baixado=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'
+sha256 local=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 baixado=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+### resultado: passou 

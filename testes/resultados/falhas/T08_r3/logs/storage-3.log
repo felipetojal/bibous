@@ -1,0 +1,41 @@
+2026/11/30 12:52:38 storage iniciado node=storage-3 address=127.0.0.1:8083 data_dir=/home/claude/b2/cluster/data/storage-3
+2026/11/30 12:52:38 mestre: nó registrado node=storage-3 address=127.0.0.1:8083 master=127.0.0.1:50051
+2026/11/30 12:52:38 put node=storage-3 operation=67098a902233449101d0aedb0af76d8b block=49fabbd682c09d3d0dd4b9603bfd6aa6 version=1 error=<nil>
+2026/11/30 12:52:38 put node=storage-3 operation=a2a7bbddd17164af5f95ec5e81823920 block=47ee1a688e5f3ff29bea49e7abdcbfbd version=1 error=<nil>
+2026/11/30 12:52:39 put node=storage-3 operation=0175f870c105c4afd67354bbcac090aa block=ddc2c74ab6dba3b4226472bc62881b62 version=1 error=<nil>
+2026/11/30 12:52:39 put node=storage-3 operation=fc05a6133189d43a8e768094a5a89f94 block=c388e619a8717081451b596e7b005dd0 version=1 error=<nil>
+2026/11/30 12:52:39 put node=storage-3 operation=2eede5a0817c544437c094e960168043 block=a20dc248ba03fb0e2da785882817ca35 version=1 error=<nil>
+2026/11/30 12:52:39 put node=storage-3 operation=588260111bbd89b915a3359722a17036 block=b3c5b6a64c6ec04352ea07bc2e328aa4 version=1 error=<nil>
+2026/11/30 12:52:39 put node=storage-3 operation=195e7c7fe3962aac0156f97e00884e48 block=f9da9a89e41ad2f3fee9451afcdf6426 version=1 error=<nil>
+2026/11/30 12:52:39 put node=storage-3 operation=20fc00919cf3edcc782add0c597c01b9 block=1215c9ceacffae910ea5787423bd57c9 version=1 error=<nil>
+2026/11/30 12:52:39 put node=storage-3 operation=3320cd0388a1b2a08109129f2ef7f266 block=6687f73ceb5247f66b979ce2d06a65f3 version=1 error=<nil>
+2026/11/30 12:52:39 put node=storage-3 operation=457efd13d5b328e2d7da26a00b2f576b block=0873af501428c3bfa71a5260a382addc version=1 error=<nil>
+2026/11/30 12:52:39 put node=storage-3 operation=cddedc51d4052ed058e2245b9cbe28fb block=3294100a2618f35a06a8248759f94253 version=1 error=<nil>
+2026/11/30 12:52:39 put node=storage-3 operation=5b8d18b8106a8580f5c9073a95a6285b block=27d6d27ca0bdeabe27ef304f3e83b2c7 version=1 error=<nil>
+2026/11/30 12:52:39 put node=storage-3 operation=74c3ca2b89f53fd76cbf07b7aa859f78 block=82ceee7d3060c377813143d765d0ff39 version=1 error=<nil>
+2026/11/30 12:52:39 put node=storage-3 operation=8ec86b873973251f6e528d6d67d919c8 block=0258d877759a449f19603811399bbc40 version=1 error=<nil>
+2026/11/30 12:52:40 put node=storage-3 operation=7bf13b1c0085c67984510c15abb56f56 block=cd27fb51e9eaa13859ec6c672f8b2d44 version=1 error=<nil>
+2026/11/30 12:52:40 put node=storage-3 operation=928b4b06baedb8d924030de548509104 block=b3ee50ab49d0cbdb3b9d0602c75f7fac version=1 error=<nil>
+2026/11/30 12:52:40 put node=storage-3 operation=b29f0f4186c7daf4fb6b022a3e01ceb1 block=d0bc0db66d5a036125f76d737d20c7c6 version=1 error=<nil>
+2026/11/30 12:52:40 put node=storage-3 operation=ac8e8017d0430f242bfc3a1c410cdaaf block=40c813a886024fc3cb46547b7589ffc0 version=1 error=<nil>
+2026/11/30 12:52:40 put node=storage-3 operation=ca95609c8817a3190d4179bda81b8b6d block=1e7391b2df9fcbea29aeeb2d6a4ed9e3 version=1 error=<nil>
+2026/11/30 12:52:40 put node=storage-3 operation=9e459cb78d45d76f64bade411a8cf44b block=4f7d5b1ca05f1b9fe9f8c3d0a6b785f8 version=1 error=<nil>
+2026/11/30 12:52:40 put node=storage-3 operation=e853451be136a52de16d4e1869d4775f block=894a32d72d5cefdf796aeb336bc7818d version=1 error=<nil>
+2026/11/30 12:52:40 put node=storage-3 operation=e3ae66bfbf1b3e711ed376d4c55c069c block=6684cfa1a2e225f026fec4d169099fe8 version=1 error=<nil>
+2026/11/30 12:52:41 put node=storage-3 operation=21862c7c92564961feb4afa17a0f97da block=3200fbfa8667fc17da3a11e4eb3a461b version=1 error=<nil>
+2026/11/30 12:52:43 put node=storage-3 operation=6000d81f6560aee09a4e442cebbe0e92 block=039385cd68e16471124ecb93b2678b78 version=1 error=<nil>
+2026/11/30 12:52:44 put node=storage-3 operation=2272345c93f37a6c81fbb4b3a96d4624 block=72ac4e44834faa6e3af35a23a61cb30c version=1 error=<nil>
+2026/11/30 12:52:45 put node=storage-3 operation=e6de557edd6c8926835b69008a180cf7 block=18a38ee4b5cc417c1c82dbae7334fce9 version=1 error=<nil>
+2026/11/30 12:52:46 put node=storage-3 operation=e7e4c449f699ab9eb1d31582730183be block=8eedd72ef29df2b76a86be0b784e504f version=1 error=<nil>
+2026/11/30 12:52:46 put node=storage-3 operation=7cb4eb4ff8383f2d1b94d434c50e37d9 block=a6f285733f202cb938f7da9f9956c9a9 version=1 error=<nil>
+2026/11/30 12:52:53 mestre: heartbeat falhou node=storage-3 erro=rpc error: code = Unavailable desc = connection error: desc = "transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"
+2026/11/30 12:52:56 mestre: não conhece o nó (reiniciou?); registrando de novo node=storage-3
+2026/11/30 12:52:56 mestre: nó registrado node=storage-3 address=127.0.0.1:8083 master=127.0.0.1:50051
+2026/11/30 12:52:56 put node=storage-3 operation=fe2275c088ce73dcf28485f5b9c87efd block=0a2966566691129d00f5dcce009d1cc1 version=1 error=<nil>
+2026/11/30 12:53:00 put node=storage-3 operation=e72d62e0dcadeb75db91073a762bd706 block=3b9a276525614ae0c5fdf7bf28cf92ff version=1 error=<nil>
+2026/11/30 12:53:00 put node=storage-3 operation=dce887d10839e65d4d0a4c5a0e2ce025 block=af4277c9d37e23cdd741fca089f1c049 version=1 error=<nil>
+2026/11/30 12:53:00 put node=storage-3 operation=8c72e0b295fe4a4887b1627013e17654 block=eeec870f3f43b8c8ed693b57e65b43f3 version=1 error=<nil>
+2026/11/30 12:53:03 put node=storage-3 operation=054624e5ab72b9e292c5a67fae9dd10b block=470404182b1f34579bf2fe853c80cbc9 version=1 error=<nil>
+2026/11/30 12:53:04 put node=storage-3 operation=d202a5ce2dd8825c2d75141aa938b290 block=8348f60d2b6273d9d6384a1b2aa9c078 version=1 error=<nil>
+2026/11/30 12:53:05 put node=storage-3 operation=98c605dcd621e0a6b1779b6a1dd6f8ac block=f6d60d5d31cd671dae1e3db88d3f4a38 version=1 error=<nil>
+2026/11/30 12:53:07 encerrando servidor

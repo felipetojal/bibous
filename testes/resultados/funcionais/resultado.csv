@@ -1,0 +1,25 @@
+id,objetivo,esperado,status,detalhe,inicio,duracao_s
+F01,"Nós se registram sozinhos no mestre","5 nós vivos",passou,"",2026-11-30T13:53:51-0300,0.0
+F02,"Descoberta automática de nó novo","nó novo vivo sem reiniciar nada",passou,"descoberto em 299ms",2026-11-30T13:53:51-0300,0.3
+F03,"Criar diretórios (mkdir, -p)","pai inexistente falha; -p cria e é idempotente",passou,"",2026-11-30T13:53:52-0300,0.1
+F04,"Gravar e ler arquivo pequeno (1 KB)","hash igual",passou,"",2026-11-30T13:53:52-0300,0.1
+F05,"Gravar e ler arquivo médio (9 MB, 3 blocos)","hash igual",passou,"",2026-11-30T13:53:52-0300,0.7
+F06,"Gravar e ler arquivo vazio","hash igual",passou,"",2026-11-30T13:53:53-0300,0.1
+F07,"Sobrescrita só com -f","sem -f falha; com -f troca o conteúdo",passou,"",2026-11-30T13:53:53-0300,0.1
+F08,"Listar diretório","mostra arquivos e subdiretórios",passou,"",2026-11-30T13:53:53-0300,0.1
+F09,"Metadados (stat)","tamanho, hash, datas, estado, réplicas",passou,"",2026-11-30T13:53:53-0300,0.1
+F10,"Replicação sem repetição de nó/máquina","3 réplicas distintas por bloco",passou,"",2026-11-30T13:53:53-0300,0.6
+F11,"Fator de replicação configurável","-replicas 2 gera 2 réplicas",passou,"",2026-11-30T13:53:54-0300,0.1
+F12,"Replicação maior que o nº de máquinas","erro e nada publicado",passou,"",2026-11-30T13:53:54-0300,0.0
+F13,"Renomear/mover arquivo","conteúdo igual; origem some",passou,"",2026-11-30T13:53:54-0300,0.1
+F14,"mv sobre arquivo existente","sem -f falha; com -f substitui",passou,"",2026-11-30T13:53:54-0300,0.2
+F15,"Remover arquivo apaga blocos nos nós","nenhum .blk restante",passou,"",2026-11-30T13:53:54-0300,0.4
+F16,"Remover diretório (vazio, não vazio, -r)","não vazio exige -r",passou,"",2026-11-30T13:53:55-0300,0.1
+F17,"Criptografia AES-256-GCM no cliente","nós sem texto claro; chave errada falha",passou,"",2026-11-30T13:53:55-0300,0.1
+F18,"Visibilidade do estado (status)","nós, espaço e arquivos por estado",passou,"",2026-11-30T13:53:55-0300,0.0
+F19,"Escrita concorrente no mesmo caminho","uma vence, a outra recebe conflito",passou,"",2026-11-30T13:53:55-0300,0.3
+F20,"Leitura durante sobrescrita","nunca devolve arquivo parcial",parcial,"29 íntegras, 21 sem arquivo na troca, 0 parciais",2026-11-30T13:53:55-0300,4.6
+F21,"Drain de um nó","não recebe réplicas novas e é esvaziado",passou,"drenado: storage-6",2026-11-30T13:54:00-0300,13.0
+F22,"Persistência dos metadados (reinício do mestre)","árvore e arquivos intactos",passou,"",2026-11-30T13:54:13-0300,2.7
+F23,"Logs estruturados (RF12)","data/hora, componente, evento, id",parcial,"data/hora e chave=valor, mas sem campo de componente e sem formato JSON",2026-11-30T13:54:16-0300,0.0
+F24,"Métricas expostas (observabilidade)","latência, vazão, réplicas por estado",parcial,"réplicas por estado via status; latência/vazão/recuperação só pelo bench e pelos logs (sem /metrics)",2026-11-30T13:54:16-0300,0.0

@@ -1,0 +1,6 @@
+2026/11/30 12:46:04 mestre iniciado endereço=127.0.0.1:50051 dados=/home/claude/b2/cluster/data/master recuperação_via_mestre=true
+2026/11/30 12:46:10 replica repaired file=/base/b1-c000-000002 block=b1977a4df094aa685de67433ada77e80 destination=storage-3
+2026/11/30 12:46:10 replica repaired file=/base/b1-c000-000005 block=a26f5dd144c275f1320ed74d6dd95707 destination=storage-3
+2026/11/30 12:46:13 replica repaired file=/base/b1-c000-000009 block=32ae3a684f004d6d07e0a513467e567c destination=storage-3
+2026/11/30 12:46:13 replica repaired file=/base/b1-c000-000013 block=a7d4131131264a2218b025739b129f80 destination=storage-3
+2026/11/30 12:46:16 replica repaired file=/base/b1-c000-000017 block=36862aa226d43a1a9553d1a553a5c4a5 destination=storage-3

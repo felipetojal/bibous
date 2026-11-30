@@ -1,0 +1,15 @@
+### F03 — Criar diretórios (mkdir, -p)
+### esperado: pai inexistente falha; -p cria e é idempotente
+### início: 2026-11-30T13:53:52-0300
+
++ /home/claude/b2/bin/client -q mkdir /f03
+diretório criado /f03
++ /home/claude/b2/bin/client -q mkdir /f03/a/b
+erro: criar diretório /f03/a/b: diretório pai não existe (use -p): rpc error: code = NotFound desc = not found
++ /home/claude/b2/bin/client -q mkdir -p /f03/a/b
+diretório criado /f03/a/b
++ /home/claude/b2/bin/client -q mkdir -p /f03/a/b
+diretório criado /f03/a/b
++ /home/claude/b2/bin/client -q ls /f03/a
++ grep -q /f03/a/b/
+### resultado: passou 

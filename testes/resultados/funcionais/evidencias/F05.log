@@ -1,0 +1,46 @@
+### F05 — Gravar e ler arquivo médio (9 MB, 3 blocos)
+### esperado: hash igual
+### início: 2026-11-30T13:53:52-0300
+
++ /home/claude/b2/bin/client -q mkdir -p /f05
+diretório criado /f05
++ roundtrip 9437191 /f05/medio.bin
++ gerar /tmp/bibous-testes-13374/in 9437191
++ head -c 9437191 /dev/urandom
++ /home/claude/b2/bin/client -q put /tmp/bibous-testes-13374/in /f05/medio.bin
+enviado /tmp/bibous-testes-13374/in -> /f05/medio.bin (9.0 MiB, 3 blocos, 3 réplicas) em 469ms
++ /home/claude/b2/bin/client -q get /f05/medio.bin /tmp/bibous-testes-13374/out
+baixado /f05/medio.bin -> /tmp/bibous-testes-13374/out (9.0 MiB) em 86ms, hash conferido
+++ sha /tmp/bibous-testes-13374/in
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/in
+++ cut '-d ' -f1
+++ sha /tmp/bibous-testes-13374/out
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/out
+++ cut '-d ' -f1
++ [[ 782f2e9a265f3a938863a59e2915ddff06109e37bdb4236a80599e65dec99957 == \7\8\2\f\2\e\9\a\2\6\5\f\3\a\9\3\8\8\6\3\a\5\9\e\2\9\1\5\d\d\f\f\0\6\1\0\9\e\3\7\b\d\b\4\2\3\6\a\8\0\5\9\9\e\6\5\d\e\c\9\9\9\5\7 ]]
+++ sha /tmp/bibous-testes-13374/in
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/in
+++ cut '-d ' -f1
+++ sha /tmp/bibous-testes-13374/out
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/out
+++ cut '-d ' -f1
++ echo 'sha256 local=782f2e9a265f3a938863a59e2915ddff06109e37bdb4236a80599e65dec99957 baixado=782f2e9a265f3a938863a59e2915ddff06109e37bdb4236a80599e65dec99957'
+sha256 local=782f2e9a265f3a938863a59e2915ddff06109e37bdb4236a80599e65dec99957 baixado=782f2e9a265f3a938863a59e2915ddff06109e37bdb4236a80599e65dec99957
++ /home/claude/b2/bin/client -q stat /f05/medio.bin
+caminho:     /f05/medio.bin
+tamanho:     9.0 MiB (9437191 bytes armazenados)
+sha256:      782f2e9a265f3a938863a59e2915ddff06109e37bdb4236a80599e65dec99957
+estado:      íntegro
+replicação:  3
+criado:      2026-11-30 13:53
+modificado:  2026-11-30 13:53
+blocos:      3
+  #  BLOCO                             VERSÃO  TAMANHO  RÉPLICAS
+  0  138b43facff1d88ab3b1c34d30ed0bda  1       4.0 MiB  storage-1@127.0.0.1:8081, storage-2@127.0.0.1:8082, storage-3@127.0.0.1:8083
+  1  ccb627fd604f454e9beb3c01e2062583  1       4.0 MiB  storage-4@127.0.0.1:8084, storage-5@127.0.0.1:8085, storage-6@127.0.0.1:8086
+  2  8565a87e6327b1a58bfe0885e90b0b7d  1       1.0 MiB  storage-1@127.0.0.1:8081, storage-2@127.0.0.1:8082, storage-3@127.0.0.1:8083
+### resultado: passou 

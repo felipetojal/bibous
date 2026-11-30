@@ -1,0 +1,8 @@
+ts_unix_ms,quando,evento
+1796053492007,2026-11-30T12:44:52-0300,"conjunto base gravado (36 arquivos, 56 MiB)"
+1796053502033,2026-11-30T12:45:02-0300,"FALHA: kill -9 storage-1, storage-2 e storage-3"
+1796053518575,2026-11-30T12:45:18-0300,"mestre declarou os 3 nós mortos"
+1796053522846,2026-11-30T12:45:22-0300,"leitura com 3 nós fora: base=32/36"
+1796053522863,2026-11-30T12:45:22-0300,"nós storage-1..3 voltam (mesmos dados em disco)"
+1796053533672,2026-11-30T12:45:33-0300,"replicação restabelecida"
+1796053537532,2026-11-30T12:45:37-0300,"verificação final: base=36/36 carga=19/19"

@@ -1,0 +1,38 @@
+{
+  "all": {
+    "bytes": 1056964608,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 58.28172321428571,
+    "latency_ms_max": 161.445,
+    "latency_ms_p50": 56.135,
+    "latency_ms_p95": 96.5697,
+    "ok": 1008,
+    "ops": 1008,
+    "ops_per_s": 124.99302745368506,
+    "success_rate": 1,
+    "throughput_MBps": 131.06468875527526
+  },
+  "client_cpu_s": 7.779884,
+  "clients": 8,
+  "elapsed_s": 8.064449838,
+  "encrypted": false,
+  "label": "clientes=8",
+  "op": "read",
+  "read": {
+    "bytes": 1056964608,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 58.28172321428571,
+    "latency_ms_max": 161.445,
+    "latency_ms_p50": 56.135,
+    "latency_ms_p95": 96.5697,
+    "ok": 1008,
+    "ops": 1008,
+    "ops_per_s": 124.99302745368506,
+    "success_rate": 1,
+    "throughput_MBps": 131.06468875527526
+  },
+  "run": "ese5yd",
+  "size_bytes": 1048576
+}

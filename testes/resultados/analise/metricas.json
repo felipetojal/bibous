@@ -1,0 +1,1353 @@
+{
+  "funcionais": {
+    "passou": 21,
+    "parcial": 3
+  },
+  "falhas": {
+    "T01": [
+      {
+        "dir": "T01_r1",
+        "deteccao_suspeito_s": 10.459,
+        "deteccao_morto_s": 16.457,
+        "recuperacao_s": 52.457,
+        "janela_vulnerabilidade_s": 41.998,
+        "max_sub_replicados": 26,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "volume_perdido_MiB": 39.3,
+        "vazao_rereplicacao_MBps": 1.1446954666666664,
+        "disponibilidade_durante_%": 100.0,
+        "ops_durante": 397,
+        "falhas_durante": 0,
+        "ops_com_erro": 0,
+        "ultima_op_com_erro_s": 0.0,
+        "lat_p50_antes_ms": 5.851,
+        "lat_p95_antes_ms": 38.019,
+        "lat_p50_durante_ms": 6.094,
+        "lat_p95_durante_ms": 38.634,
+        "integridade_final": "97/97",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -10.03,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: kill -9 storage-2"
+          ],
+          [
+            16.48,
+            "mestre declarou storage-2 morto"
+          ],
+          [
+            52.33,
+            "replicação restabelecida (status sem sub-replicados)"
+          ],
+          [
+            58.37,
+            "verificação final: base=36/36 carga=61/61"
+          ]
+        ]
+      },
+      {
+        "dir": "T01_r2",
+        "deteccao_suspeito_s": 10.461,
+        "deteccao_morto_s": 16.461,
+        "recuperacao_s": 52.461,
+        "janela_vulnerabilidade_s": 42.0,
+        "max_sub_replicados": 27,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "volume_perdido_MiB": 40.3,
+        "vazao_rereplicacao_MBps": 1.1738225777777778,
+        "disponibilidade_durante_%": 100.0,
+        "ops_durante": 401,
+        "falhas_durante": 0,
+        "ops_com_erro": 0,
+        "ultima_op_com_erro_s": 0.0,
+        "lat_p50_antes_ms": 5.804,
+        "lat_p95_antes_ms": 36.727,
+        "lat_p50_durante_ms": 5.866,
+        "lat_p95_durante_ms": 33.704,
+        "integridade_final": "75/75",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -10.03,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: kill -9 storage-2"
+          ],
+          [
+            16.53,
+            "mestre declarou storage-2 morto"
+          ],
+          [
+            52.48,
+            "replicação restabelecida (status sem sub-replicados)"
+          ],
+          [
+            58.28,
+            "verificação final: base=36/36 carga=39/39"
+          ]
+        ]
+      },
+      {
+        "dir": "T01_r3",
+        "deteccao_suspeito_s": 10.464,
+        "deteccao_morto_s": 16.469,
+        "recuperacao_s": 55.464,
+        "janela_vulnerabilidade_s": 45.0,
+        "max_sub_replicados": 29,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "volume_perdido_MiB": 40.5,
+        "vazao_rereplicacao_MBps": 1.089045467367611,
+        "disponibilidade_durante_%": 100.0,
+        "ops_durante": 423,
+        "falhas_durante": 0,
+        "ops_com_erro": 0,
+        "ultima_op_com_erro_s": 0.0,
+        "lat_p50_antes_ms": 5.508,
+        "lat_p95_antes_ms": 32.974,
+        "lat_p50_durante_ms": 5.858,
+        "lat_p95_durante_ms": 36.808,
+        "integridade_final": "93/93",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -10.03,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: kill -9 storage-2"
+          ],
+          [
+            16.48,
+            "mestre declarou storage-2 morto"
+          ],
+          [
+            55.56,
+            "replicação restabelecida (status sem sub-replicados)"
+          ],
+          [
+            61.55,
+            "verificação final: base=36/36 carga=57/57"
+          ]
+        ]
+      }
+    ],
+    "T02": [
+      {
+        "dir": "T02_r1",
+        "deteccao_suspeito_s": 10.712,
+        "deteccao_morto_s": 16.712,
+        "recuperacao_s": 91.712,
+        "janela_vulnerabilidade_s": 81.0,
+        "max_sub_replicados": 42,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "disponibilidade_durante_%": 98.38472834067548,
+        "ops_durante": 681,
+        "falhas_durante": 11,
+        "ops_com_erro": 11,
+        "ultima_op_com_erro_s": 10.429,
+        "lat_p50_antes_ms": 5.592,
+        "lat_p95_antes_ms": 32.663,
+        "lat_p50_durante_ms": 5.915,
+        "lat_p95_durante_ms": 105.827,
+        "integridade_final": "98/98",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -10.03,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: kill -9 storage-2 e storage-4"
+          ],
+          [
+            16.79,
+            "mestre declarou storage-2 e storage-4 mortos"
+          ],
+          [
+            91.64,
+            "replicação restabelecida (status sem sub-replicados)"
+          ],
+          [
+            97.62,
+            "verificação final: base=36/36 carga=62/62"
+          ]
+        ]
+      },
+      {
+        "dir": "T02_r2",
+        "deteccao_suspeito_s": 10.462,
+        "deteccao_morto_s": 16.462,
+        "recuperacao_s": 97.462,
+        "janela_vulnerabilidade_s": 87.0,
+        "max_sub_replicados": 45,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "disponibilidade_durante_%": 99.039780521262,
+        "ops_durante": 729,
+        "falhas_durante": 7,
+        "ops_com_erro": 7,
+        "ultima_op_com_erro_s": 8.528,
+        "lat_p50_antes_ms": 5.566,
+        "lat_p95_antes_ms": 32.955,
+        "lat_p50_durante_ms": 6.152,
+        "lat_p95_durante_ms": 46.157,
+        "integridade_final": "121/121",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -10.03,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: kill -9 storage-2 e storage-4"
+          ],
+          [
+            16.56,
+            "mestre declarou storage-2 e storage-4 mortos"
+          ],
+          [
+            97.43,
+            "replicação restabelecida (status sem sub-replicados)"
+          ],
+          [
+            103.66,
+            "verificação final: base=36/36 carga=85/85"
+          ]
+        ]
+      },
+      {
+        "dir": "T02_r3",
+        "deteccao_suspeito_s": 10.716,
+        "deteccao_morto_s": 16.716,
+        "recuperacao_s": 97.716,
+        "janela_vulnerabilidade_s": 87.0,
+        "max_sub_replicados": 45,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "disponibilidade_durante_%": 99.4572591587517,
+        "ops_durante": 737,
+        "falhas_durante": 4,
+        "ops_com_erro": 4,
+        "ultima_op_com_erro_s": 7.826,
+        "lat_p50_antes_ms": 5.737,
+        "lat_p95_antes_ms": 47.508,
+        "lat_p50_durante_ms": 5.802,
+        "lat_p95_durante_ms": 44.747,
+        "integridade_final": "119/119",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -10.03,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: kill -9 storage-2 e storage-4"
+          ],
+          [
+            16.78,
+            "mestre declarou storage-2 e storage-4 mortos"
+          ],
+          [
+            97.6,
+            "replicação restabelecida (status sem sub-replicados)"
+          ],
+          [
+            103.53,
+            "verificação final: base=36/36 carga=83/83"
+          ]
+        ]
+      }
+    ],
+    "T03": [
+      {
+        "dir": "T03_r1",
+        "deteccao_suspeito_s": 10.466,
+        "deteccao_morto_s": 16.465,
+        "recuperacao_s": 31.466,
+        "janela_vulnerabilidade_s": 21.0,
+        "max_sub_replicados": 46,
+        "max_indisponiveis": 5,
+        "amostras_sem_resposta_do_mestre": 0,
+        "disponibilidade_durante_%": 86.66666666666667,
+        "ops_durante": 225,
+        "falhas_durante": 30,
+        "ops_com_erro": 30,
+        "ultima_op_com_erro_s": 27.631,
+        "lat_p50_antes_ms": 5.898,
+        "lat_p95_antes_ms": 35.536,
+        "lat_p50_durante_ms": 5.755,
+        "lat_p95_durante_ms": 10.496,
+        "integridade_final": "55/55",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -10.03,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: kill -9 storage-1, storage-2 e storage-3"
+          ],
+          [
+            16.54,
+            "mestre declarou os 3 nós mortos"
+          ],
+          [
+            20.81,
+            "leitura com 3 nós fora: base=32/36"
+          ],
+          [
+            20.83,
+            "nós storage-1..3 voltam (mesmos dados em disco)"
+          ],
+          [
+            31.64,
+            "replicação restabelecida"
+          ],
+          [
+            35.5,
+            "verificação final: base=36/36 carga=19/19"
+          ]
+        ]
+      }
+    ],
+    "T04": [
+      {
+        "dir": "T04_r1",
+        "deteccao_suspeito_s": null,
+        "deteccao_morto_s": null,
+        "recuperacao_s": 8.596,
+        "janela_vulnerabilidade_s": 8.501,
+        "max_sub_replicados": 5,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "integridade_final": "36/36",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -0.14,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: 5 cópias de blocos corrompidas (posição 1)"
+          ],
+          [
+            0.02,
+            "leitura de todos os arquivos de /base"
+          ],
+          [
+            0.55,
+            "leitura concluída: 36/36 corretos"
+          ],
+          [
+            8.78,
+            "cópias corrompidas substituídas e réplicas restabelecidas"
+          ],
+          [
+            9.31,
+            "verificação final: base=36/36 carga=sem carga"
+          ]
+        ]
+      },
+      {
+        "dir": "T04_r2",
+        "deteccao_suspeito_s": null,
+        "deteccao_morto_s": null,
+        "recuperacao_s": 8.339,
+        "janela_vulnerabilidade_s": 8.25,
+        "max_sub_replicados": 5,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "integridade_final": "36/36",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -0.15,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: 5 cópias de blocos corrompidas (posição 1)"
+          ],
+          [
+            0.03,
+            "leitura de todos os arquivos de /base"
+          ],
+          [
+            0.58,
+            "leitura concluída: 36/36 corretos"
+          ],
+          [
+            8.82,
+            "cópias corrompidas substituídas e réplicas restabelecidas"
+          ],
+          [
+            9.34,
+            "verificação final: base=36/36 carga=sem carga"
+          ]
+        ]
+      },
+      {
+        "dir": "T04_r3",
+        "deteccao_suspeito_s": null,
+        "deteccao_morto_s": null,
+        "recuperacao_s": 8.834,
+        "janela_vulnerabilidade_s": 8.751,
+        "max_sub_replicados": 5,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "integridade_final": "36/36",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -0.16,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: 5 cópias de blocos corrompidas (posição 1)"
+          ],
+          [
+            0.01,
+            "leitura de todos os arquivos de /base"
+          ],
+          [
+            0.62,
+            "leitura concluída: 36/36 corretos"
+          ],
+          [
+            8.88,
+            "cópias corrompidas substituídas e réplicas restabelecidas"
+          ],
+          [
+            9.45,
+            "verificação final: base=36/36 carga=sem carga"
+          ]
+        ]
+      }
+    ],
+    "T05": [
+      {
+        "dir": "T05_r1",
+        "deteccao_suspeito_s": null,
+        "deteccao_morto_s": null,
+        "recuperacao_s": 8.635,
+        "janela_vulnerabilidade_s": 5.751,
+        "max_sub_replicados": 3,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "integridade_final": "36/36",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -0.11,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: 3 cópias de blocos corrompidas (posição 2)"
+          ],
+          [
+            8.7,
+            "cópias corrompidas substituídas (sem nenhuma leitura de cliente)"
+          ],
+          [
+            9.29,
+            "verificação final: base=36/36 carga=sem carga"
+          ]
+        ]
+      },
+      {
+        "dir": "T05_r2",
+        "deteccao_suspeito_s": null,
+        "deteccao_morto_s": null,
+        "recuperacao_s": 8.617,
+        "janela_vulnerabilidade_s": 5.75,
+        "max_sub_replicados": 3,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "integridade_final": "36/36",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -0.12,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: 3 cópias de blocos corrompidas (posição 2)"
+          ],
+          [
+            8.71,
+            "cópias corrompidas substituídas (sem nenhuma leitura de cliente)"
+          ],
+          [
+            9.29,
+            "verificação final: base=36/36 carga=sem carga"
+          ]
+        ]
+      },
+      {
+        "dir": "T05_r3",
+        "deteccao_suspeito_s": null,
+        "deteccao_morto_s": null,
+        "recuperacao_s": 8.631,
+        "janela_vulnerabilidade_s": 6.001,
+        "max_sub_replicados": 3,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "integridade_final": "36/36",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -0.11,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: 3 cópias de blocos corrompidas (posição 2)"
+          ],
+          [
+            8.59,
+            "cópias corrompidas substituídas (sem nenhuma leitura de cliente)"
+          ],
+          [
+            9.17,
+            "verificação final: base=36/36 carga=sem carga"
+          ]
+        ]
+      }
+    ],
+    "T05antes": [
+      {
+        "dir": "T05antes_r1",
+        "deteccao_suspeito_s": null,
+        "deteccao_morto_s": null,
+        "recuperacao_s": null,
+        "janela_vulnerabilidade_s": null,
+        "max_sub_replicados": 0,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "integridade_final": "36/36",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -0.09,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: 3 cópias de blocos corrompidas (posição 2)"
+          ],
+          [
+            141.65,
+            "TIMEOUT esperando correção"
+          ],
+          [
+            142.2,
+            "verificação final: base=36/36 carga=sem carga"
+          ]
+        ]
+      }
+    ],
+    "T06": [
+      {
+        "dir": "T06_r1",
+        "deteccao_suspeito_s": null,
+        "deteccao_morto_s": null,
+        "recuperacao_s": null,
+        "janela_vulnerabilidade_s": null,
+        "max_sub_replicados": 0,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "integridade_final": "36/36",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -4.07,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: kill -9 no cliente durante o upload de 400 MiB"
+          ],
+          [
+            1.08,
+            "arquivos visíveis em /grande: 0; arquivos: 36 íntegros, 0 sub-replicados, 0 indisponíveis; 1 uploads pendentes"
+          ],
+          [
+            1.1,
+            "blocos órfãos no disco dos nós: 996 MiB no total"
+          ],
+          [
+            1.64,
+            "verificação final: base=36/36 carga=sem carga"
+          ]
+        ]
+      }
+    ],
+    "T07": [
+      {
+        "dir": "T07_r1",
+        "deteccao_suspeito_s": 10.689,
+        "deteccao_morto_s": 16.688,
+        "recuperacao_s": null,
+        "janela_vulnerabilidade_s": null,
+        "max_sub_replicados": 19,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "integridade_final": "36/36",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -4.05,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: kill -9 storage-3 durante o upload de 600 MiB"
+          ],
+          [
+            1.92,
+            "upload terminou: falhou - ['indisponivel']"
+          ],
+          [
+            1.96,
+            "visíveis em /grande: 0; arquivos: 36 íntegros, 0 sub-replicados, 0 indisponíveis; 0 uploads pendentes"
+          ],
+          [
+            30.68,
+            "novo upload sem storage-3: ok"
+          ],
+          [
+            31.24,
+            "verificação final: base=36/36 carga=sem carga"
+          ]
+        ]
+      }
+    ],
+    "T08": [
+      {
+        "dir": "T08_r1",
+        "deteccao_suspeito_s": null,
+        "deteccao_morto_s": null,
+        "recuperacao_s": 5.714,
+        "janela_vulnerabilidade_s": 0.251,
+        "max_sub_replicados": 38,
+        "max_indisponiveis": 9,
+        "amostras_sem_resposta_do_mestre": 21,
+        "disponibilidade_durante_%": 2.2222222222222223,
+        "ops_durante": 45,
+        "falhas_durante": 44,
+        "ops_com_erro": 44,
+        "ultima_op_com_erro_s": 5.527,
+        "lat_p50_antes_ms": 5.56,
+        "lat_p95_antes_ms": 38.103,
+        "lat_p50_durante_ms": 8.517,
+        "lat_p95_durante_ms": 8.517,
+        "integridade_final": "56/56",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -10.03,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: kill -9 no mestre"
+          ],
+          [
+            3.02,
+            "mestre reiniciado"
+          ],
+          [
+            5.64,
+            "todos os nós registrados de novo"
+          ],
+          [
+            16.48,
+            "verificação final: base=36/36 carga=20/20"
+          ]
+        ]
+      },
+      {
+        "dir": "T08_r2",
+        "deteccao_suspeito_s": null,
+        "deteccao_morto_s": null,
+        "recuperacao_s": 5.708,
+        "janela_vulnerabilidade_s": 0.25,
+        "max_sub_replicados": 0,
+        "max_indisponiveis": 49,
+        "amostras_sem_resposta_do_mestre": 21,
+        "disponibilidade_durante_%": 2.2222222222222223,
+        "ops_durante": 45,
+        "falhas_durante": 44,
+        "ops_com_erro": 44,
+        "ultima_op_com_erro_s": 5.461,
+        "lat_p50_antes_ms": 5.851,
+        "lat_p95_antes_ms": 35.759,
+        "lat_p50_durante_ms": 7.765,
+        "lat_p95_durante_ms": 7.765,
+        "integridade_final": "54/54",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -10.03,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: kill -9 no mestre"
+          ],
+          [
+            3.02,
+            "mestre reiniciado"
+          ],
+          [
+            5.64,
+            "todos os nós registrados de novo"
+          ],
+          [
+            16.45,
+            "verificação final: base=36/36 carga=18/18"
+          ]
+        ]
+      },
+      {
+        "dir": "T08_r3",
+        "deteccao_suspeito_s": null,
+        "deteccao_morto_s": null,
+        "recuperacao_s": null,
+        "janela_vulnerabilidade_s": null,
+        "max_sub_replicados": 0,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 22,
+        "disponibilidade_durante_%": 63.63636363636363,
+        "ops_durante": 121,
+        "falhas_durante": 44,
+        "ops_com_erro": 44,
+        "ultima_op_com_erro_s": 5.454,
+        "lat_p50_antes_ms": 5.632,
+        "lat_p95_antes_ms": 35.143,
+        "lat_p50_durante_ms": 6.109,
+        "lat_p95_durante_ms": 35.451,
+        "integridade_final": "51/51",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -10.02,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: kill -9 no mestre"
+          ],
+          [
+            3.03,
+            "mestre reiniciado"
+          ],
+          [
+            5.66,
+            "todos os nós registrados de novo"
+          ],
+          [
+            16.52,
+            "verificação final: base=36/36 carga=15/15"
+          ]
+        ]
+      }
+    ],
+    "T09": [
+      {
+        "dir": "T09_r1",
+        "deteccao_suspeito_s": 10.708,
+        "deteccao_morto_s": 16.708,
+        "recuperacao_s": 52.707,
+        "janela_vulnerabilidade_s": 41.999,
+        "max_sub_replicados": 26,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "disponibilidade_durante_%": 100.0,
+        "ops_durante": 403,
+        "falhas_durante": 0,
+        "ops_com_erro": 0,
+        "ultima_op_com_erro_s": 0.0,
+        "lat_p50_antes_ms": 5.976,
+        "lat_p95_antes_ms": 33.253,
+        "lat_p50_durante_ms": 6.094,
+        "lat_p95_durante_ms": 37.168,
+        "integridade_final": "94/94",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -7.03,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: kill -9 storage-2"
+          ],
+          [
+            16.57,
+            "mestre declarou storage-2 morto"
+          ],
+          [
+            52.61,
+            "replicação restabelecida sem storage-2"
+          ],
+          [
+            52.63,
+            "storage-2 volta com os dados antigos"
+          ],
+          [
+            52.95,
+            "storage-2 registrado e vivo de novo"
+          ],
+          [
+            63.86,
+            "verificação final: base=36/36 carga=58/58"
+          ]
+        ]
+      }
+    ],
+    "T10": [
+      {
+        "dir": "T10_r1",
+        "deteccao_suspeito_s": 10.469,
+        "deteccao_morto_s": 16.47,
+        "recuperacao_s": 52.469,
+        "janela_vulnerabilidade_s": 42.0,
+        "max_sub_replicados": 27,
+        "max_indisponiveis": 0,
+        "amostras_sem_resposta_do_mestre": 0,
+        "disponibilidade_durante_%": 100.0,
+        "ops_durante": 401,
+        "falhas_durante": 0,
+        "ops_com_erro": 0,
+        "ultima_op_com_erro_s": 0.0,
+        "lat_p50_antes_ms": 5.648,
+        "lat_p95_antes_ms": 28.491,
+        "lat_p50_durante_ms": 5.947,
+        "lat_p95_durante_ms": 35.941,
+        "integridade_final": "83/83",
+        "integridade_%": 100.0,
+        "eventos": [
+          [
+            -10.02,
+            "conjunto base gravado (36 arquivos, 56 MiB)"
+          ],
+          [
+            0.0,
+            "FALHA: SIGSTOP em storage-2 (processo vivo, sem responder)"
+          ],
+          [
+            16.48,
+            "mestre declarou storage-2 morto"
+          ],
+          [
+            52.53,
+            "replicação restabelecida"
+          ],
+          [
+            52.56,
+            "SIGCONT em storage-2 (nó volta a responder)"
+          ],
+          [
+            52.6,
+            "storage-2 vivo de novo"
+          ],
+          [
+            58.57,
+            "verificação final: base=36/36 carga=47/47"
+          ]
+        ]
+      }
+    ]
+  },
+  "E9": [
+    {
+      "dir": "r1",
+      "deteccao_suspeito_s": 8.984,
+      "deteccao_morto_s": 14.985,
+      "recuperacao_s": 128.984,
+      "janela_vulnerabilidade_s": 120.0,
+      "max_sub_replicados": 79,
+      "max_indisponiveis": 0,
+      "amostras_sem_resposta_do_mestre": 0,
+      "disponibilidade_durante_%": 98.50187265917603,
+      "ops_durante": 1602,
+      "falhas_durante": 24,
+      "ops_com_erro": 24,
+      "ultima_op_com_erro_s": 8.766,
+      "lat_p50_antes_ms": 13.97,
+      "lat_p95_antes_ms": 79.667,
+      "lat_p50_durante_ms": 15.791,
+      "lat_p95_durante_ms": 114.949,
+      "eventos": [
+        [
+          0.0,
+          "FALHA: kill -9 storage-2"
+        ],
+        [
+          14.97,
+          "mestre declarou storage-2 morto"
+        ],
+        [
+          129.03,
+          "replicação restabelecida"
+        ]
+      ]
+    },
+    {
+      "dir": "r2",
+      "deteccao_suspeito_s": 9.231,
+      "deteccao_morto_s": 15.231,
+      "recuperacao_s": 132.427,
+      "janela_vulnerabilidade_s": 123.196,
+      "max_sub_replicados": 83,
+      "max_indisponiveis": 0,
+      "amostras_sem_resposta_do_mestre": 0,
+      "disponibilidade_durante_%": 98.63420427553444,
+      "ops_durante": 1684,
+      "falhas_durante": 23,
+      "ops_com_erro": 23,
+      "ultima_op_com_erro_s": 8.974,
+      "lat_p50_antes_ms": 14.594,
+      "lat_p95_antes_ms": 73.338,
+      "lat_p50_durante_ms": 14.557,
+      "lat_p95_durante_ms": 113.136,
+      "eventos": [
+        [
+          0.0,
+          "FALHA: kill -9 storage-2"
+        ],
+        [
+          15.27,
+          "mestre declarou storage-2 morto"
+        ],
+        [
+          132.43,
+          "replicação restabelecida"
+        ]
+      ]
+    },
+    {
+      "dir": "r3",
+      "deteccao_suspeito_s": 8.987,
+      "deteccao_morto_s": 14.986,
+      "recuperacao_s": 116.987,
+      "janela_vulnerabilidade_s": 108.0,
+      "max_sub_replicados": 72,
+      "max_indisponiveis": 0,
+      "amostras_sem_resposta_do_mestre": 0,
+      "disponibilidade_durante_%": 99.21450151057402,
+      "ops_durante": 1655,
+      "falhas_durante": 13,
+      "ops_com_erro": 13,
+      "ultima_op_com_erro_s": 7.256,
+      "lat_p50_antes_ms": 14.489,
+      "lat_p95_antes_ms": 81.959,
+      "lat_p50_durante_ms": 14.734,
+      "lat_p95_durante_ms": 113.207,
+      "eventos": [
+        [
+          0.0,
+          "FALHA: kill -9 storage-2"
+        ],
+        [
+          14.97,
+          "mestre declarou storage-2 morto"
+        ],
+        [
+          117.25,
+          "replicação restabelecida"
+        ]
+      ]
+    }
+  ],
+  "desempenho": {
+    "E1": {
+      "3": {
+        "write": {
+          "MBps": 34.23488452273352,
+          "ic": 7.111019486229918,
+          "ops_s": 3.2648930094464803,
+          "lat_avg": 2272.8410972222223,
+          "lat_p95": 2948.079983333333,
+          "n": 3
+        },
+        "read": {
+          "MBps": 178.44679968579712,
+          "ic": 16.919724523698132,
+          "ops_s": 17.01801297052356,
+          "lat_avg": 383.9623611111111,
+          "lat_p95": 507.73598333333325,
+          "n": 3
+        }
+      },
+      "5": {
+        "write": {
+          "MBps": 41.01640684883332,
+          "ic": 3.616772878087033,
+          "ops_s": 3.9116293763001746,
+          "lat_avg": 1871.052986111111,
+          "lat_p95": 2509.7579,
+          "n": 3
+        },
+        "read": {
+          "MBps": 173.77208595856627,
+          "ic": 2.2599709168084092,
+          "ops_s": 16.57219752870238,
+          "lat_avg": 388.6358333333334,
+          "lat_p95": 540.0648166666666,
+          "n": 3
+        }
+      },
+      "8": {
+        "write": {
+          "MBps": 40.916345380937294,
+          "ic": 2.3495705241989455,
+          "ops_s": 3.90208677110074,
+          "lat_avg": 1882.0623333333335,
+          "lat_p95": 2301.3987333333334,
+          "n": 3
+        },
+        "read": {
+          "MBps": 171.41086905293034,
+          "ic": 16.57672194372712,
+          "ops_s": 16.347014336865456,
+          "lat_avg": 375.6763333333334,
+          "lat_p95": 664.3868166666666,
+          "n": 3
+        }
+      },
+      "12": {
+        "write": {
+          "MBps": 40.97287718203701,
+          "ic": 0.4489811731115996,
+          "ops_s": 3.907478063777638,
+          "lat_avg": 1867.4202361111113,
+          "lat_p95": 2363.7217666666666,
+          "n": 3
+        },
+        "read": {
+          "MBps": 166.9525936319698,
+          "ic": 14.28527769672057,
+          "ops_s": 15.921840060421923,
+          "lat_avg": 409.76113888888887,
+          "lat_p95": 649.1549166666666,
+          "n": 3
+        }
+      }
+    },
+    "E2": {
+      "1": {
+        "write": {
+          "MBps": 17.255750343314276,
+          "ic": 1.708283851388975,
+          "ops_s": 16.456365912737155,
+          "lat_avg": 57.71947424467299,
+          "lat_p95": 70.78516666666667,
+          "n": 3
+        },
+        "read": {
+          "MBps": 71.50374737599189,
+          "ic": 4.766340824225734,
+          "ops_s": 68.19128739928426,
+          "lat_avg": 11.9609070755445,
+          "lat_p95": 15.400933333333331,
+          "n": 3
+        }
+      },
+      "2": {
+        "write": {
+          "MBps": 21.07079416833829,
+          "ic": 1.6159258843269857,
+          "ops_s": 20.094675224626815,
+          "lat_avg": 94.96345047207625,
+          "lat_p95": 116.90233333333333,
+          "n": 3
+        },
+        "read": {
+          "MBps": 105.79515757923838,
+          "ic": 8.171191582959906,
+          "ops_s": 100.89412458347165,
+          "lat_avg": 16.48055832560854,
+          "lat_p95": 22.9799,
+          "n": 3
+        }
+      },
+      "4": {
+        "write": {
+          "MBps": 24.69078615277517,
+          "ic": 0.4081259374587352,
+          "ops_s": 23.546968605780766,
+          "lat_avg": 162.7168624291012,
+          "lat_p95": 210.51358333333332,
+          "n": 3
+        },
+        "read": {
+          "MBps": 122.35590950296844,
+          "ic": 2.756577860169319,
+          "ops_s": 116.68768835350842,
+          "lat_avg": 29.853467188309146,
+          "lat_p95": 44.7827,
+          "n": 3
+        }
+      },
+      "8": {
+        "write": {
+          "MBps": 26.974737760149235,
+          "ic": 1.8567568458418227,
+          "ops_s": 25.725114593648183,
+          "lat_avg": 300.3642923543562,
+          "lat_p95": 399.1794999999999,
+          "n": 3
+        },
+        "read": {
+          "MBps": 130.95451660268378,
+          "ic": 5.4417702853673235,
+          "ops_s": 124.88795910137537,
+          "lat_avg": 58.28392738621489,
+          "lat_p95": 95.11324999999998,
+          "n": 3
+        }
+      },
+      "16": {
+        "write": {
+          "MBps": 28.173194671951297,
+          "ic": 1.609121787003838,
+          "ops_s": 26.86805216975336,
+          "lat_avg": 576.0822658829074,
+          "lat_p95": 810.85975,
+          "n": 3
+        },
+        "read": {
+          "MBps": 135.38938263513754,
+          "ic": 2.8121408655598983,
+          "ops_s": 129.117376933229,
+          "lat_avg": 116.61940200640358,
+          "lat_p95": 214.69846666666666,
+          "n": 3
+        }
+      },
+      "32": {
+        "write": {
+          "MBps": 29.162807400592733,
+          "ic": 1.6037268498832753,
+          "ops_s": 27.811820412247403,
+          "lat_avg": 1103.5074423860806,
+          "lat_p95": 1565.0667499999993,
+          "n": 3
+        },
+        "read": {
+          "MBps": 139.2651609244402,
+          "ic": 11.805637916122864,
+          "ops_s": 132.8136071438219,
+          "lat_avg": 231.3221335919248,
+          "lat_p95": 540.3595333333334,
+          "n": 3
+        }
+      }
+    },
+    "E3": {
+      "4KiB": {
+        "write": {
+          "MBps": 0.21727577526683595,
+          "ic": 0.00672939269829974,
+          "ops_s": 53.04584357100487,
+          "lat_avg": 74.1448522531334,
+          "lat_p95": 105.50164999999998,
+          "n": 3
+        },
+        "read": {
+          "MBps": 2.7999560948139566,
+          "ic": 0.06807235494129893,
+          "ops_s": 683.5830309604387,
+          "lat_avg": 5.059282002966878,
+          "lat_p95": 8.645616666666664,
+          "n": 3
+        }
+      },
+      "64KiB": {
+        "write": {
+          "MBps": 3.081148566030826,
+          "ic": 0.1178894207646465,
+          "ops_s": 47.014596039288726,
+          "lat_avg": 83.7381802993706,
+          "lat_p95": 113.86243333333333,
+          "n": 3
+        },
+        "read": {
+          "MBps": 34.95511443174563,
+          "ic": 2.0286818246987988,
+          "ops_s": 533.3727177695561,
+          "lat_avg": 6.7062638887300565,
+          "lat_p95": 11.331099999999998,
+          "n": 3
+        }
+      },
+      "1MiB": {
+        "write": {
+          "MBps": 23.207864623456587,
+          "ic": 1.3184532171733658,
+          "ops_s": 22.132744430023752,
+          "lat_avg": 174.15794290583563,
+          "lat_p95": 218.17168333333333,
+          "n": 3
+        },
+        "read": {
+          "MBps": 117.07506043500915,
+          "ic": 3.3291329377684256,
+          "ops_s": 111.65147822857774,
+          "lat_avg": 31.3108897435103,
+          "lat_p95": 48.27708333333332,
+          "n": 3
+        }
+      },
+      "10MiB": {
+        "write": {
+          "MBps": 37.86235601403889,
+          "ic": 2.1622447173332904,
+          "ops_s": 3.6108356489218605,
+          "lat_avg": 1032.7229956439392,
+          "lat_p95": 1267.6886833333333,
+          "n": 3
+        },
+        "read": {
+          "MBps": 160.75162939026373,
+          "ic": 5.03909774106864,
+          "ops_s": 15.33047002699506,
+          "lat_avg": 209.37449240974937,
+          "lat_p95": 280.30736666666667,
+          "n": 3
+        }
+      },
+      "100MiB": {
+        "write": {
+          "MBps": 41.36150801521922,
+          "ic": 2.463554758270319,
+          "ops_s": 0.3944540788194582,
+          "lat_avg": 9611.647166666668,
+          "lat_p95": 9723.830066666667,
+          "n": 3
+        },
+        "read": {
+          "MBps": 171.08425323013626,
+          "ic": 7.1047356962005,
+          "ops_s": 1.6315865824712394,
+          "lat_avg": 1873.6809374999998,
+          "lat_p95": 2109.329583333333,
+          "n": 3
+        }
+      }
+    },
+    "E5": {
+      "1": {
+        "write": {
+          "MBps": 84.58691327499629,
+          "ic": 10.176488564680069,
+          "ops_s": 8.066836669444683,
+          "lat_avg": 435.9013888888889,
+          "lat_p95": 542.3011833333333,
+          "n": 3
+        },
+        "read": {
+          "MBps": 145.1766779642781,
+          "ic": 51.25694790673521,
+          "ops_s": 13.845126911571322,
+          "lat_avg": 220.82747222222224,
+          "lat_p95": 304.09605,
+          "n": 3
+        }
+      },
+      "2": {
+        "write": {
+          "MBps": 50.12896135528479,
+          "ic": 1.880558312122858,
+          "ops_s": 4.780670295265654,
+          "lat_avg": 766.5605277777778,
+          "lat_p95": 934.5496,
+          "n": 3
+        },
+        "read": {
+          "MBps": 159.5409055600927,
+          "ic": 23.712813735865915,
+          "ops_s": 15.21500640488555,
+          "lat_avg": 211.70891666666668,
+          "lat_p95": 274.51533333333333,
+          "n": 3
+        }
+      },
+      "3": {
+        "write": {
+          "MBps": 35.50926589511315,
+          "ic": 4.1489380614599645,
+          "ops_s": 3.38642748786098,
+          "lat_avg": 1105.0782777777777,
+          "lat_p95": 1348.05325,
+          "n": 3
+        },
+        "read": {
+          "MBps": 158.2082597564545,
+          "ic": 4.4298011259647385,
+          "ops_s": 15.087915397305919,
+          "lat_avg": 206.43783333333334,
+          "lat_p95": 247.57085,
+          "n": 3
+        }
+      },
+      "4": {
+        "write": {
+          "MBps": 28.648491853409958,
+          "ic": 2.0996703924396587,
+          "ops_s": 2.732133088437076,
+          "lat_avg": 1388.3626111111112,
+          "lat_p95": 1597.77125,
+          "n": 3
+        },
+        "read": {
+          "MBps": 151.95069090361145,
+          "ic": 20.352726372351082,
+          "ops_s": 14.491147127495903,
+          "lat_avg": 220.2308888888889,
+          "lat_p95": 274.4672,
+          "n": 3
+        }
+      }
+    },
+    "E6": {
+      "sem_write": [
+        37.54731890656923,
+        1.0752433333333333
+      ],
+      "sem_read": [
+        154.78411295659498,
+        0.8940296666666667
+      ],
+      "com_write": [
+        35.331232935709686,
+        1.4484903333333332
+      ],
+      "com_read": [
+        159.73431142618847,
+        0.8414136666666666
+      ]
+    }
+  }
+}

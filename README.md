@@ -97,3 +97,19 @@ No download, chama `GetFileMetadata`, lê cada bloco de uma réplica e confere o
 Com criptografia, o nonce de cada bloco é derivado por HMAC da chave, do índice e do conteúdo, e vai junto do bloco; nós e mestre só veem texto cifrado e o hash registrado é o do conteúdo cifrado. Baixe com a mesma `-key` usada no envio.
 
 Testes (sobem o mestre e storages reais em portas locais): `go test ./internal/client/`.
+
+## Testes e avaliação (Parte 2)
+
+Tudo o que foi usado na avaliação está em `testes/`; o relatório é `testes/RELATORIO_TESTES.md`.
+
+```bash
+bash scripts/local-cluster.sh start      # compila (inclui bin/bench) — pode parar em seguida
+bash testes/ambiente.sh                  # CPU, memória, disco (dd), rede, versões
+bash testes/funcionais.sh                # F01–F24, evidências em testes/resultados/funcionais/
+bash testes/falhas.sh                    # T01–T10 (falhas de nós, corrupção, mestre...)
+bash testes/desempenho.sh                # E1–E9 (escala, carga, tamanho, replicação, cifra, recuperação)
+python3 testes/analise.py                # médias com IC 95%, tabelas e gráficos
+```
+
+Cada script aceita uma lista de testes (`bash testes/falhas.sh T01 T04`) e variáveis como `REPETICOES=5`, `E1_NOS="3 5 8 12"`.
+O gerador de carga é `bin/bench` (`load`, `watch`, `verify`, `cpu`): o conteúdo de cada arquivo é derivado do caminho, então toda leitura é conferida contra o hash esperado.

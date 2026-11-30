@@ -169,6 +169,9 @@ func (c *Client) prepareUpload(ctx context.Context, remotePath string, size int6
 		if err := validatePlacement(i, b); err != nil {
 			return "", nil, err
 		}
+		if len(knownReplicas(b.GetReplicas())) != len(b.GetReplicas()) {
+			return "", nil, fmt.Errorf("bloco %d: mestre indicou réplica sem endereço", i)
+		}
 		if int64(b.GetSize()) != specs[i].size || b.GetSha256() != specs[i].hash {
 			return "", nil, fmt.Errorf("bloco %d: tamanho/hash diferentes do enviado", i)
 		}

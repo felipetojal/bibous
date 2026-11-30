@@ -1,0 +1,30 @@
+### F14 — mv sobre arquivo existente
+### esperado: sem -f falha; com -f substitui
+### início: 2026-11-30T13:53:54-0300
+
++ /home/claude/b2/bin/client -q mkdir -p /f14
+diretório criado /f14
++ gerar /tmp/bibous-testes-13374/a 10
++ head -c 10 /dev/urandom
++ gerar /tmp/bibous-testes-13374/b 20
++ head -c 20 /dev/urandom
++ /home/claude/b2/bin/client -q put /tmp/bibous-testes-13374/a /f14/a
+enviado /tmp/bibous-testes-13374/a -> /f14/a (10 B, 1 blocos, 3 réplicas) em 26ms
++ /home/claude/b2/bin/client -q put /tmp/bibous-testes-13374/b /f14/b
+enviado /tmp/bibous-testes-13374/b -> /f14/b (20 B, 1 blocos, 3 réplicas) em 29ms
++ /home/claude/b2/bin/client -q mv /f14/a /f14/b
+erro: mover /f14/a para /f14/b: destino já existe ou diretório de destino não existe (use -f para sobrescrever): rpc error: code = AlreadyExists desc = conflict
++ /home/claude/b2/bin/client -q mv -f /f14/a /f14/b
+movido /f14/a -> /f14/b
++ /home/claude/b2/bin/client -q get /f14/b /tmp/bibous-testes-13374/out
+baixado /f14/b -> /tmp/bibous-testes-13374/out (10 B) em 4ms, hash conferido
+++ sha /tmp/bibous-testes-13374/out
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/out
+++ cut '-d ' -f1
+++ sha /tmp/bibous-testes-13374/a
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/a
+++ cut '-d ' -f1
++ [[ 1bdd89c4afd518ab26a241fd1219d5e49c77645c64aa9df4630380c87e579535 == \1\b\d\d\8\9\c\4\a\f\d\5\1\8\a\b\2\6\a\2\4\1\f\d\1\2\1\9\d\5\e\4\9\c\7\7\6\4\5\c\6\4\a\a\9\d\f\4\6\3\0\3\8\0\c\8\7\e\5\7\9\5\3\5 ]]
+### resultado: passou 

@@ -1,0 +1,371 @@
+### F20 — Leitura durante sobrescrita
+### esperado: nunca devolve arquivo parcial
+### início: 2026-11-30T13:53:55-0300
+
++ /home/claude/b2/bin/client -q mkdir -p /f20
+diretório criado /f20
++ gerar /tmp/bibous-testes-13374/a 6291456
++ head -c 6291456 /dev/urandom
++ gerar /tmp/bibous-testes-13374/b 6291456
++ head -c 6291456 /dev/urandom
++ /home/claude/b2/bin/client -q put /tmp/bibous-testes-13374/a /f20/x
+enviado /tmp/bibous-testes-13374/a -> /f20/x (6.0 MiB, 2 blocos, 3 réplicas) em 327ms
++ local ha hb
+++ sha /tmp/bibous-testes-13374/a
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/a
+++ cut '-d ' -f1
++ ha=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
+++ sha /tmp/bibous-testes-13374/b
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/b
+++ cut '-d ' -f1
++ hb=d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537
++ local pw=14323
++ local ok=0 ausente=0 ruim=0
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=1
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=2
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ cut '-d ' -f1
+++ sha256sum /tmp/bibous-testes-13374/r
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=3
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=4
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=1
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \d\1\f\7\d\b\a\7\3\1\f\d\9\e\f\3\0\c\f\9\3\b\3\b\6\d\b\b\3\c\2\5\2\d\7\a\b\8\5\d\b\8\7\a\6\d\f\c\8\4\c\b\e\7\0\c\8\0\9\f\0\5\3\7 ]]
++ ok=5
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \d\1\f\7\d\b\a\7\3\1\f\d\9\e\f\3\0\c\f\9\3\b\3\b\6\d\b\b\3\c\2\5\2\d\7\a\b\8\5\d\b\8\7\a\6\d\f\c\8\4\c\b\e\7\0\c\8\0\9\f\0\5\3\7 ]]
++ ok=6
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \d\1\f\7\d\b\a\7\3\1\f\d\9\e\f\3\0\c\f\9\3\b\3\b\6\d\b\b\3\c\2\5\2\d\7\a\b\8\5\d\b\8\7\a\6\d\f\c\8\4\c\b\e\7\0\c\8\0\9\f\0\5\3\7 ]]
++ ok=7
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ cut '-d ' -f1
+++ sha256sum /tmp/bibous-testes-13374/r
++ h=d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \d\1\f\7\d\b\a\7\3\1\f\d\9\e\f\3\0\c\f\9\3\b\3\b\6\d\b\b\3\c\2\5\2\d\7\a\b\8\5\d\b\8\7\a\6\d\f\c\8\4\c\b\e\7\0\c\8\0\9\f\0\5\3\7 ]]
++ ok=8
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=9
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=10
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=11
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=12
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=2
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=3
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \d\1\f\7\d\b\a\7\3\1\f\d\9\e\f\3\0\c\f\9\3\b\3\b\6\d\b\b\3\c\2\5\2\d\7\a\b\8\5\d\b\8\7\a\6\d\f\c\8\4\c\b\e\7\0\c\8\0\9\f\0\5\3\7 ]]
++ ok=13
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \d\1\f\7\d\b\a\7\3\1\f\d\9\e\f\3\0\c\f\9\3\b\3\b\6\d\b\b\3\c\2\5\2\d\7\a\b\8\5\d\b\8\7\a\6\d\f\c\8\4\c\b\e\7\0\c\8\0\9\f\0\5\3\7 ]]
++ ok=14
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \d\1\f\7\d\b\a\7\3\1\f\d\9\e\f\3\0\c\f\9\3\b\3\b\6\d\b\b\3\c\2\5\2\d\7\a\b\8\5\d\b\8\7\a\6\d\f\c\8\4\c\b\e\7\0\c\8\0\9\f\0\5\3\7 ]]
++ ok=15
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=4
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=5
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=6
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=7
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=16
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=17
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=18
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=8
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=9
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \d\1\f\7\d\b\a\7\3\1\f\d\9\e\f\3\0\c\f\9\3\b\3\b\6\d\b\b\3\c\2\5\2\d\7\a\b\8\5\d\b\8\7\a\6\d\f\c\8\4\c\b\e\7\0\c\8\0\9\f\0\5\3\7 ]]
++ ok=19
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \d\1\f\7\d\b\a\7\3\1\f\d\9\e\f\3\0\c\f\9\3\b\3\b\6\d\b\b\3\c\2\5\2\d\7\a\b\8\5\d\b\8\7\a\6\d\f\c\8\4\c\b\e\7\0\c\8\0\9\f\0\5\3\7 ]]
++ ok=20
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \d\1\f\7\d\b\a\7\3\1\f\d\9\e\f\3\0\c\f\9\3\b\3\b\6\d\b\b\3\c\2\5\2\d\7\a\b\8\5\d\b\8\7\a\6\d\f\c\8\4\c\b\e\7\0\c\8\0\9\f\0\5\3\7 ]]
++ ok=21
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=10
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=11
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=12
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=13
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=22
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=23
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=24
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=25
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=14
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=15
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=16
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \d\1\f\7\d\b\a\7\3\1\f\d\9\e\f\3\0\c\f\9\3\b\3\b\6\d\b\b\3\c\2\5\2\d\7\a\b\8\5\d\b\8\7\a\6\d\f\c\8\4\c\b\e\7\0\c\8\0\9\f\0\5\3\7 ]]
++ ok=26
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \d\1\f\7\d\b\a\7\3\1\f\d\9\e\f\3\0\c\f\9\3\b\3\b\6\d\b\b\3\c\2\5\2\d\7\a\b\8\5\d\b\8\7\a\6\d\f\c\8\4\c\b\e\7\0\c\8\0\9\f\0\5\3\7 ]]
++ ok=27
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ [[ d1f7dba731fd9ef30cf93b3b6dbb3c252d7ab85db87a6dfc84cbe70c809f0537 == \d\1\f\7\d\b\a\7\3\1\f\d\9\e\f\3\0\c\f\9\3\b\3\b\6\d\b\b\3\c\2\5\2\d\7\a\b\8\5\d\b\8\7\a\6\d\f\c\8\4\c\b\e\7\0\c\8\0\9\f\0\5\3\7 ]]
++ ok=28
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=17
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=18
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=19
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=20
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
++ ausente=21
++ kill -0 14323
++ /home/claude/b2/bin/client -q get /f20/x /tmp/bibous-testes-13374/r
+++ sha /tmp/bibous-testes-13374/r
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/r
+++ cut '-d ' -f1
++ h=15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485
++ [[ 15f3e8df113830c87a29326827c6a6ceadc741d290d4e4ca13fd7767e3e00485 == \1\5\f\3\e\8\d\f\1\1\3\8\3\0\c\8\7\a\2\9\3\2\6\8\2\7\c\6\a\6\c\e\a\d\c\7\4\1\d\2\9\0\d\4\e\4\c\a\1\3\f\d\7\7\6\7\e\3\e\0\0\4\8\5 ]]
++ ok=29
++ kill -0 14323
++ wait 14323
++ echo 'leituras íntegras=29 falharam(arquivo ausente na troca)=21 parciais/misturadas=0'
+leituras íntegras=29 falharam(arquivo ausente na troca)=21 parciais/misturadas=0
++ DETALHE='29 íntegras, 21 sem arquivo na troca, 0 parciais'
++ [[ 0 == 0 ]]
++ [[ 21 == 0 ]]
++ return 2
+### resultado: parcial 29 íntegras, 21 sem arquivo na troca, 0 parciais

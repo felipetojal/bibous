@@ -1,0 +1,38 @@
+{
+  "all": {
+    "bytes": 562036736,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 12.254867537313439,
+    "latency_ms_max": 159.537,
+    "latency_ms_p50": 11.327,
+    "latency_ms_p95": 15.6225,
+    "ok": 536,
+    "ops": 536,
+    "ops_per_s": 66.96283043948672,
+    "success_rate": 1,
+    "throughput_MBps": 70.21561689091523
+  },
+  "client_cpu_s": 4.680461,
+  "clients": 1,
+  "elapsed_s": 8.00444062,
+  "encrypted": false,
+  "label": "clientes=1",
+  "op": "read",
+  "read": {
+    "bytes": 562036736,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 12.254867537313439,
+    "latency_ms_max": 159.537,
+    "latency_ms_p50": 11.327,
+    "latency_ms_p95": 15.6225,
+    "ok": 536,
+    "ops": 536,
+    "ops_per_s": 66.96283043948672,
+    "success_rate": 1,
+    "throughput_MBps": 70.21561689091523
+  },
+  "run": "df6enm",
+  "size_bytes": 1048576
+}

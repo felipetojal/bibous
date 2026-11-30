@@ -1,0 +1,38 @@
+{
+  "all": {
+    "bytes": 251658240,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 404.104625,
+    "latency_ms_max": 642.513,
+    "latency_ms_p50": 393.736,
+    "latency_ms_p95": 537.9830499999999,
+    "ok": 24,
+    "ops": 24,
+    "ops_per_s": 16.27151122004192,
+    "success_rate": 1,
+    "throughput_MBps": 170.61916149066676
+  },
+  "client_cpu_s": 1.738135,
+  "clients": 8,
+  "elapsed_s": 1.474970559,
+  "encrypted": false,
+  "label": "nos=3",
+  "op": "read",
+  "read": {
+    "bytes": 251658240,
+    "errors": {},
+    "failed": 0,
+    "latency_ms_avg": 404.104625,
+    "latency_ms_max": 642.513,
+    "latency_ms_p50": 393.736,
+    "latency_ms_p95": 537.9830499999999,
+    "ok": 24,
+    "ops": 24,
+    "ops_per_s": 16.27151122004192,
+    "success_rate": 1,
+    "throughput_MBps": 170.61916149066676
+  },
+  "run": "a427le",
+  "size_bytes": 10485760
+}

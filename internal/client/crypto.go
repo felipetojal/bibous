@@ -74,3 +74,19 @@ func decryptBlock(key []byte, blockIndex uint32, data []byte) ([]byte, error) {
 	}
 	return plain, nil
 }
+
+// EncryptForBench e DecryptForBench expõem a cifra só para medir custo (bench cpu).
+func EncryptForBench(key, plain []byte) []byte {
+	out, _ := encryptBlock(key, 0, plain)
+	return out
+}
+
+var benchCipher []byte
+
+func DecryptForBench(key, plain []byte) []byte {
+	if len(benchCipher) != len(plain)+gcmOverhead {
+		benchCipher, _ = encryptBlock(key, 0, plain)
+	}
+	out, _ := decryptBlock(key, 0, benchCipher)
+	return out
+}

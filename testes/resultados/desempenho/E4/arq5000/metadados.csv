@@ -1,0 +1,7 @@
+metrica,valor
+ls_com_stat_ms,953
+stat_medio_ms,9
+rss_mestre_MiB,23.2
+snapshot_mestre_KiB,3256
+reinicio_mestre_ms,599
+rss_mestre_apos_reinicio_MiB,20.7

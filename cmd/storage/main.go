@@ -49,6 +49,10 @@ func main() {
 				case <-ticker.C:
 					result, err := store.Scrub()
 					log.Printf("scrub periódico node=%s checked=%d corrupt=%d error=%v", cfg.NodeId, result.Checked, result.Corrupt, err)
+					// Avisa o mestre para descartar as cópias ruins e recriá-las.
+					if cfg.MasterAddr != "" && len(result.CorruptBlocks) > 0 {
+						storage.ReportCorrupt(cfg.MasterAddr, cfg.NodeId, result.CorruptBlocks)
+					}
 				}
 			}
 		}()

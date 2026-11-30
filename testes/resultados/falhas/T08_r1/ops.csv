@@ -1,0 +1,199 @@
+start_unix_ms,client,op,path,bytes,latency_ms,ok,err_class,err
+1796053900494,0,write,/carga/c-c000-000001,262144,85.497,true,,
+1796053900497,1,write,/carga/c-c001-000002,262144,84.434,true,,
+1796053900830,0,read,/carga/c-c001-000002,262144,5.868,true,,
+1796053900832,1,read,/carga/c-c000-000001,262144,6.055,true,,
+1796053901087,0,read,/carga/c-c001-000002,262144,6.308,true,,
+1796053901090,1,write,/carga/c-c001-000003,262144,31.517,true,,
+1796053901345,0,read,/carga/c-c000-000001,262144,4.811,true,,
+1796053901373,1,read,/carga/c-c001-000002,262144,5.187,true,,
+1796053901601,0,read,/carga/c-c000-000001,262144,7.303,true,,
+1796053901629,1,read,/carga/c-c001-000002,262144,5.052,true,,
+1796053901860,0,read,/carga/c-c001-000003,262144,6.157,true,,
+1796053901887,1,write,/carga/c-c001-000004,262144,35.470,true,,
+1796053902118,0,read,/carga/c-c001-000002,262144,4.370,true,,
+1796053902174,1,read,/carga/c-c001-000002,262144,11.493,true,,
+1796053902375,0,read,/carga/c-c001-000004,262144,6.524,true,,
+1796053902437,1,read,/carga/c-c001-000002,262144,6.092,true,,
+1796053902634,0,write,/carga/c-c000-000005,262144,38.103,true,,
+1796053902694,1,read,/carga/c-c001-000004,262144,5.253,true,,
+1796053902923,0,read,/carga/c-c000-000005,262144,4.749,true,,
+1796053902951,1,read,/carga/c-c000-000001,262144,4.680,true,,
+1796053903179,0,read,/carga/c-c000-000001,262144,5.606,true,,
+1796053903208,1,read,/carga/c-c001-000004,262144,6.312,true,,
+1796053903436,0,read,/carga/c-c001-000003,262144,5.487,true,,
+1796053903466,1,read,/carga/c-c000-000005,262144,4.947,true,,
+1796053903696,0,write,/carga/c-c000-000006,262144,46.537,true,,
+1796053903726,1,write,/carga/c-c001-000007,262144,40.148,true,,
+1796053903993,0,read,/carga/c-c001-000007,262144,5.452,true,,
+1796053904017,1,read,/carga/c-c001-000002,262144,5.376,true,,
+1796053904250,0,read,/carga/c-c000-000005,262144,5.279,true,,
+1796053904274,1,read,/carga/c-c000-000006,262144,5.387,true,,
+1796053904507,0,read,/carga/c-c001-000004,262144,4.993,true,,
+1796053904531,1,read,/carga/c-c000-000006,262144,5.683,true,,
+1796053904763,0,read,/carga/c-c001-000002,262144,6.537,true,,
+1796053904789,1,read,/carga/c-c000-000001,262144,7.973,true,,
+1796053905022,0,read,/carga/c-c000-000005,262144,7.098,true,,
+1796053905048,1,read,/carga/c-c001-000007,262144,4.395,true,,
+1796053905280,0,read,/carga/c-c000-000005,262144,6.251,true,,
+1796053905304,1,read,/carga/c-c001-000007,262144,5.545,true,,
+1796053905537,0,read,/carga/c-c000-000006,262144,5.122,true,,
+1796053905561,1,read,/carga/c-c001-000003,262144,5.560,true,,
+1796053905795,0,write,/carga/c-c000-000008,262144,33.628,true,,
+1796053905818,1,read,/carga/c-c001-000002,262144,6.808,true,,
+1796053906077,1,read,/carga/c-c001-000003,262144,7.773,true,,
+1796053906080,0,read,/carga/c-c001-000004,262144,8.014,true,,
+1796053906336,1,read,/carga/c-c000-000008,262144,5.549,true,,
+1796053906342,0,write,/carga/c-c000-000009,262144,35.623,true,,
+1796053906593,1,read,/carga/c-c000-000009,262144,5.289,true,,
+1796053906628,0,read,/carga/c-c000-000009,262144,5.821,true,,
+1796053906850,1,read,/carga/c-c001-000003,262144,5.143,true,,
+1796053906886,0,read,/carga/c-c000-000009,262144,4.376,true,,
+1796053907108,1,write,/carga/c-c001-000010,262144,34.996,true,,
+1796053907142,0,read,/carga/c-c001-000003,262144,4.712,true,,
+1796053907393,1,read,/carga/c-c000-000008,262144,4.580,true,,
+1796053907399,0,read,/carga/c-c001-000007,262144,4.923,true,,
+1796053907649,1,read,/carga/c-c000-000009,262144,5.296,true,,
+1796053907654,0,read,/carga/c-c000-000006,262144,8.252,true,,
+1796053907906,1,read,/carga/c-c001-000003,262144,4.771,true,,
+1796053907914,0,read,/carga/c-c001-000004,262144,5.687,true,,
+1796053908163,1,read,/carga/c-c000-000001,262144,5.626,true,,
+1796053908171,0,read,/carga/c-c000-000005,262144,4.206,true,,
+1796053908420,1,read,/carga/c-c000-000001,262144,5.022,true,,
+1796053908427,0,read,/carga/c-c001-000010,262144,4.417,true,,
+1796053908677,1,read,/carga/c-c001-000010,262144,4.992,true,,
+1796053908682,0,read,/carga/c-c001-000004,262144,5.101,true,,
+1796053908933,1,read,/carga/c-c001-000007,262144,4.919,true,,
+1796053908940,0,read,/carga/c-c000-000006,262144,4.381,true,,
+1796053909189,1,read,/carga/c-c000-000009,262144,4.662,true,,
+1796053909196,0,read,/carga/c-c001-000002,262144,4.415,true,,
+1796053909445,1,read,/carga/c-c000-000005,262144,6.143,true,,
+1796053909452,0,read,/carga/c-c001-000010,262144,4.239,true,,
+1796053909703,1,read,/carga/c-c001-000010,262144,5.620,true,,
+1796053909709,0,read,/carga/c-c001-000010,262144,5.983,true,,
+1796053909960,1,read,/carga/c-c001-000007,262144,6.064,true,,
+1796053909968,0,write,/carga/c-c000-000011,262144,34.871,true,,
+1796053910217,1,read,/carga/c-c000-000005,262144,5.283,true,,
+1796053910253,0,read,/carga/c-c000-000005,262144,5.030,true,,
+1796053910473,1,read,/carga/c-c000-000009,262144,5.609,true,,
+1796053910510,0,read,/carga/c-c000-000011,262144,8.517,true,,
+1796053910730,1,read,/carga/c-c001-000002,262144,0.686,false,indisponivel,"consultar /carga/c-c001-000002: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053910769,0,read,/carga/c-c001-000004,262144,0.284,false,indisponivel,"consultar /carga/c-c001-000004: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053910981,1,read,/carga/c-c001-000002,262144,0.228,false,indisponivel,"consultar /carga/c-c001-000002: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053911021,0,read,/carga/c-c000-000005,262144,0.052,false,indisponivel,"consultar /carga/c-c000-000005: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053911234,1,write,/carga/c-c001-000012,262144,3.186,false,indisponivel,"preparar upload no mestre: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053911271,0,read,/carga/c-c001-000004,262144,0.187,false,indisponivel,"consultar /carga/c-c001-000004: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053911487,1,read,/carga/c-c000-000005,262144,0.067,false,indisponivel,"consultar /carga/c-c000-000005: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053911522,0,read,/carga/c-c001-000007,262144,0.059,false,indisponivel,"consultar /carga/c-c001-000007: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053911738,1,read,/carga/c-c000-000011,262144,0.049,false,indisponivel,"consultar /carga/c-c000-000011: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053911772,0,read,/carga/c-c001-000010,262144,0.066,false,indisponivel,"consultar /carga/c-c001-000010: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053911989,1,read,/carga/c-c001-000004,262144,0.064,false,indisponivel,"consultar /carga/c-c001-000004: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053912023,0,read,/carga/c-c000-000005,262144,0.056,false,indisponivel,"consultar /carga/c-c000-000005: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053912239,1,read,/carga/c-c000-000008,262144,0.078,false,indisponivel,"consultar /carga/c-c000-000008: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053912274,0,read,/carga/c-c000-000006,262144,0.085,false,indisponivel,"consultar /carga/c-c000-000006: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053912489,1,read,/carga/c-c000-000001,262144,0.061,false,indisponivel,"consultar /carga/c-c000-000001: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053912525,0,read,/carga/c-c000-000009,262144,0.058,false,indisponivel,"consultar /carga/c-c000-000009: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053912740,1,read,/carga/c-c001-000003,262144,0.065,false,indisponivel,"consultar /carga/c-c001-000003: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053912776,0,read,/carga/c-c000-000006,262144,0.054,false,indisponivel,"consultar /carga/c-c000-000006: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053912991,1,read,/carga/c-c001-000004,262144,0.072,false,indisponivel,"consultar /carga/c-c001-000004: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053913027,0,read,/carga/c-c000-000008,262144,0.077,false,indisponivel,"consultar /carga/c-c000-000008: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053913242,1,read,/carga/c-c000-000011,262144,0.057,false,indisponivel,"consultar /carga/c-c000-000011: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053913278,0,read,/carga/c-c000-000009,262144,0.053,false,indisponivel,"consultar /carga/c-c000-000009: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053913493,1,read,/carga/c-c000-000011,262144,0.056,false,indisponivel,"consultar /carga/c-c000-000011: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053913528,0,read,/carga/c-c001-000007,262144,0.083,false,indisponivel,"consultar /carga/c-c001-000007: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053913744,1,read,/carga/c-c000-000009,262144,0.106,false,indisponivel,"consultar /carga/c-c000-000009: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053913779,0,read,/carga/c-c001-000003,262144,0.083,false,indisponivel,"consultar /carga/c-c001-000003: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053913997,1,write,/carga/c-c001-000013,262144,3.754,false,indisponivel,"preparar upload no mestre: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053914030,0,read,/carga/c-c001-000010,262144,0.210,false,indisponivel,"consultar /carga/c-c001-000010: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053914251,1,read,/carga/c-c000-000001,262144,0.090,false,indisponivel,"consultar /carga/c-c000-000001: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053914280,0,read,/carga/c-c000-000009,262144,0.071,false,indisponivel,"consultar /carga/c-c000-000009: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053914502,1,read,/carga/c-c001-000002,262144,0.091,false,indisponivel,"consultar /carga/c-c001-000002: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053914531,0,read,/carga/c-c000-000009,262144,0.054,false,indisponivel,"consultar /carga/c-c000-000009: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053914753,1,read,/carga/c-c000-000001,262144,0.054,false,indisponivel,"consultar /carga/c-c000-000001: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053914782,0,read,/carga/c-c001-000004,262144,0.058,false,indisponivel,"consultar /carga/c-c001-000004: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053915004,1,read,/carga/c-c001-000003,262144,0.086,false,indisponivel,"consultar /carga/c-c001-000003: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053915032,0,read,/carga/c-c000-000005,262144,0.080,false,indisponivel,"consultar /carga/c-c000-000005: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053915255,1,read,/carga/c-c001-000002,262144,0.068,false,indisponivel,"consultar /carga/c-c001-000002: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053915283,0,read,/carga/c-c000-000005,262144,0.061,false,indisponivel,"consultar /carga/c-c000-000005: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053915505,1,read,/carga/c-c000-000005,262144,0.066,false,indisponivel,"consultar /carga/c-c000-000005: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053915533,0,read,/carga/c-c000-000008,262144,0.124,false,indisponivel,"consultar /carga/c-c000-000008: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053915757,1,read,/carga/c-c000-000009,262144,0.081,false,indisponivel,"consultar /carga/c-c000-000009: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053915784,0,read,/carga/c-c000-000006,262144,0.052,false,indisponivel,"consultar /carga/c-c000-000006: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053916008,1,read,/carga/c-c000-000005,262144,0.081,false,indisponivel,"consultar /carga/c-c000-000005: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053916034,0,read,/carga/c-c000-000008,262144,0.067,false,indisponivel,"consultar /carga/c-c000-000008: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp 127.0.0.1:50051: connect: connection refused"""
+1796053916259,1,read,/carga/c-c000-000006,262144,6.994,true,,
+1796053916285,0,read,/carga/c-c001-000003,262144,4.964,true,,
+1796053916517,1,read,/carga/c-c000-000011,262144,4.968,true,,
+1796053916541,0,read,/carga/c-c000-000011,262144,5.131,true,,
+1796053916776,1,write,/carga/c-c001-000014,262144,43.873,true,,
+1796053916797,0,read,/carga/c-c000-000005,262144,8.805,true,,
+1796053917058,0,read,/carga/c-c001-000010,262144,16.107,true,,
+1796053917070,1,read,/carga/c-c000-000005,262144,40.449,true,,
+1796053917326,0,read,/carga/c-c000-000008,262144,4.569,true,,
+1796053917363,1,read,/carga/c-c000-000009,262144,5.382,true,,
+1796053917582,0,read,/carga/c-c000-000011,262144,8.290,true,,
+1796053917620,1,read,/carga/c-c001-000002,262144,4.668,true,,
+1796053917845,0,write,/carga/c-c000-000015,262144,32.016,true,,
+1796053917876,1,read,/carga/c-c000-000008,262144,4.801,true,,
+1796053918128,0,read,/carga/c-c001-000002,262144,6.750,true,,
+1796053918132,1,read,/carga/c-c001-000004,262144,4.510,true,,
+1796053918387,0,read,/carga/c-c000-000009,262144,9.646,true,,
+1796053918388,1,read,/carga/c-c000-000005,262144,4.459,true,,
+1796053918644,1,read,/carga/c-c000-000009,262144,7.296,true,,
+1796053918649,0,read,/carga/c-c000-000001,262144,9.192,true,,
+1796053918906,1,read,/carga/c-c000-000009,262144,8.031,true,,
+1796053918911,0,read,/carga/c-c001-000002,262144,7.074,true,,
+1796053919165,1,read,/carga/c-c000-000009,262144,6.697,true,,
+1796053919169,0,read,/carga/c-c001-000007,262144,7.662,true,,
+1796053919424,1,read,/carga/c-c001-000004,262144,4.888,true,,
+1796053919429,0,read,/carga/c-c000-000006,262144,4.483,true,,
+1796053919680,1,read,/carga/c-c001-000010,262144,5.185,true,,
+1796053919685,0,read,/carga/c-c000-000015,262144,4.070,true,,
+1796053919938,1,write,/carga/c-c001-000016,262144,60.957,true,,
+1796053919940,0,read,/carga/c-c001-000002,262144,5.862,true,,
+1796053920197,0,read,/carga/c-c001-000007,262144,7.982,true,,
+1796053920250,1,read,/carga/c-c000-000001,262144,5.057,true,,
+1796053920456,0,read,/carga/c-c001-000010,262144,9.023,true,,
+1796053920506,1,read,/carga/c-c001-000010,262144,5.582,true,,
+1796053920717,0,read,/carga/c-c000-000008,262144,6.213,true,,
+1796053920763,1,read,/carga/c-c000-000006,262144,6.882,true,,
+1796053920975,0,read,/carga/c-c000-000015,262144,5.787,true,,
+1796053921021,1,read,/carga/c-c000-000006,262144,5.450,true,,
+1796053921233,0,read,/carga/c-c001-000002,262144,5.852,true,,
+1796053921279,1,read,/carga/c-c001-000002,262144,5.630,true,,
+1796053921489,0,read,/carga/c-c000-000001,262144,5.040,true,,
+1796053921537,1,read,/carga/c-c000-000006,262144,9.333,true,,
+1796053921748,0,write,/carga/c-c000-000017,262144,28.132,true,,
+1796053921798,1,read,/carga/c-c000-000011,262144,4.987,true,,
+1796053922029,0,write,/carga/c-c000-000018,262144,27.188,true,,
+1796053922055,1,read,/carga/c-c000-000008,262144,6.055,true,,
+1796053922307,0,read,/carga/c-c001-000003,262144,5.861,true,,
+1796053922312,1,read,/carga/c-c000-000001,262144,4.134,true,,
+1796053922564,0,read,/carga/c-c001-000010,262144,4.215,true,,
+1796053922570,1,write,/carga/c-c001-000019,262144,31.193,true,,
+1796053922820,0,read,/carga/c-c001-000007,262144,5.927,true,,
+1796053922851,1,read,/carga/c-c001-000010,262144,5.259,true,,
+1796053923077,0,read,/carga/c-c001-000016,262144,7.017,true,,
+1796053923108,1,read,/carga/c-c000-000008,262144,5.274,true,,
+1796053923336,0,read,/carga/c-c001-000014,262144,5.222,true,,
+1796053923365,1,read,/carga/c-c000-000006,262144,5.684,true,,
+1796053923592,0,read,/carga/c-c001-000014,262144,4.856,true,,
+1796053923624,1,write,/carga/c-c001-000020,262144,31.266,true,,
+1796053923848,0,read,/carga/c-c000-000011,262144,5.191,true,,
+1796053923907,1,write,/carga/c-c001-000021,262144,35.995,true,,
+1796053924106,0,read,/carga/c-c001-000019,262144,5.355,true,,
+1796053924193,1,read,/carga/c-c000-000018,262144,5.489,true,,
+1796053924362,0,read,/carga/c-c000-000011,262144,5.203,true,,
+1796053924450,1,read,/carga/c-c001-000016,262144,4.808,true,,
+1796053924620,0,read,/carga/c-c001-000002,262144,4.500,true,,
+1796053924706,1,read,/carga/c-c000-000001,262144,5.375,true,,
+1796053924876,0,read,/carga/c-c001-000020,262144,5.600,true,,
+1796053924963,1,read,/carga/c-c001-000020,262144,5.662,true,,
+1796053925134,0,read,/carga/c-c000-000009,262144,4.713,true,,
+1796053925220,1,read,/carga/c-c000-000006,262144,5.328,true,,
+1796053925391,0,write,/carga/c-c000-000022,262144,30.028,true,,
+1796053925477,1,read,/carga/c-c000-000022,262144,5.313,true,,
+1796053925672,0,read,/carga/c-c000-000009,262144,5.112,true,,
+1796053925734,1,read,/carga/c-c001-000004,262144,5.954,true,,
+1796053925928,0,read,/carga/c-c001-000016,262144,4.992,true,,
+1796053925991,1,read,/carga/c-c000-000017,262144,5.328,true,,

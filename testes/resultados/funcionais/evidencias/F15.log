@@ -1,0 +1,32 @@
+### F15 — Remover arquivo apaga blocos nos nós
+### esperado: nenhum .blk restante
+### início: 2026-11-30T13:53:54-0300
+
++ /home/claude/b2/bin/client -q mkdir -p /f15
+diretório criado /f15
++ gerar /tmp/bibous-testes-13374/a 5242880
++ head -c 5242880 /dev/urandom
++ /home/claude/b2/bin/client -q put /tmp/bibous-testes-13374/a /f15/a
+enviado /tmp/bibous-testes-13374/a -> /f15/a (5.0 MiB, 2 blocos, 3 réplicas) em 280ms
++ local ids
+++ /home/claude/b2/bin/client -q stat /f15/a
+++ awk '/^  [0-9]/ {print $2}'
++ ids='0bab0ff1fcfecafc7d2201178605b248
+06712961f93832229d93dff5da938cc8'
++ /home/claude/b2/bin/client -q rm /f15/a
++ tee /tmp/bibous-testes-13374/rm
+removido /f15/a (6 cópias de blocos apagadas nos nós)
++ local sobra=0
++ local b
++ for b in $ids
+++ wc -l
+++ ls '/home/claude/b2/cluster/data/storage-*/0bab0ff1fcfecafc7d2201178605b248-v*.blk'
++ sobra=0
++ for b in $ids
+++ wc -l
+++ ls '/home/claude/b2/cluster/data/storage-*/06712961f93832229d93dff5da938cc8-v*.blk'
++ sobra=0
++ echo 'arquivos .blk restantes: 0'
+arquivos .blk restantes: 0
++ [[ 0 == 0 ]]
+### resultado: passou 

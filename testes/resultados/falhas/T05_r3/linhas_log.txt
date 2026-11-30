@@ -1,0 +1,12 @@
+2026/11/30 12:50:43 replica repaired file=/base/b1-c000-000002 block=896fb93c173b21417dd9b9198a5346f3 destination=storage-3
+2026/11/30 12:50:43 replica repaired file=/base/b1-c000-000006 block=a812bbc928d01b9f76336a1c82d34073 destination=storage-3
+2026/11/30 12:50:46 replica repaired file=/base/b1-c000-000010 block=07c4b3a70842e5886f9dd21cc1f11081 destination=storage-5
+2026/11/30 12:50:40 scrub periódico node=storage-1 checked=29 corrupt=1 error=<nil>
+2026/11/30 12:50:40 scrub: corrupção reportada ao mestre node=storage-1 block=a812bbc928d01b9f76336a1c82d34073 version=1
+2026/11/30 12:50:45 scrub periódico node=storage-1 checked=29 corrupt=1 error=<nil>
+2026/11/30 12:50:40 scrub periódico node=storage-4 checked=21 corrupt=1 error=<nil>
+2026/11/30 12:50:40 scrub: corrupção reportada ao mestre node=storage-4 block=07c4b3a70842e5886f9dd21cc1f11081 version=1
+2026/11/30 12:50:45 scrub periódico node=storage-4 checked=21 corrupt=1 error=<nil>
+2026/11/30 12:50:40 scrub periódico node=storage-5 checked=20 corrupt=1 error=<nil>
+2026/11/30 12:50:40 scrub: corrupção reportada ao mestre node=storage-5 block=896fb93c173b21417dd9b9198a5346f3 version=1
+2026/11/30 12:50:45 scrub periódico node=storage-5 checked=20 corrupt=1 error=<nil>

@@ -135,3 +135,27 @@ func (l *MasterLink) heartbeat(ctx context.Context, master mpb.MasterServiceClie
 	_, err := master.Heartbeat(ctx, req)
 	return err
 }
+
+// ReportCorrupt avisa o mestre sobre blocos que o scrubbing encontrou
+// corrompidos. O mestre tira a réplica do mapa e agenda uma nova cópia; se
+// ele já sabia (NotFound), não há o que fazer.
+func ReportCorrupt(masterAddr, nodeID string, blocks []BlockKey) {
+	conn, err := grpc.NewClient(masterAddr, grpc.WithTransportCredentials(insecure.NewCredentials()))
+	if err != nil {
+		log.Printf("mestre: endereço inválido %s: %v", masterAddr, err)
+		return
+	}
+	defer conn.Close()
+	master := mpb.NewMasterServiceClient(conn)
+	for _, b := range blocks {
+		ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+		_, err := master.ReportCorruption(ctx, &mpb.CorruptionReport{NodeId: nodeID, BlockId: b.BlockID, Version: int64(b.Version)})
+		cancel()
+		switch {
+		case err == nil:
+			log.Printf("scrub: corrupção reportada ao mestre node=%s block=%s version=%d", nodeID, b.BlockID, b.Version)
+		case status.Code(err) != codes.NotFound:
+			log.Printf("scrub: falha ao reportar corrupção node=%s block=%s erro=%v", nodeID, b.BlockID, err)
+		}
+	}
+}

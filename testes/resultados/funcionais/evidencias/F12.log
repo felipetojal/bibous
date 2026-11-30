@@ -1,0 +1,16 @@
+### F12 — Replicação maior que o nº de máquinas
+### esperado: erro e nada publicado
+### início: 2026-11-30T13:53:54-0300
+
++ /home/claude/b2/bin/client -q mkdir -p /f12
+diretório criado /f12
++ gerar /tmp/bibous-testes-13374/a 100
++ head -c 100 /dev/urandom
++ /home/claude/b2/bin/client -q -replicas 8 put /tmp/bibous-testes-13374/a /f12/x
+erro: preparar upload no mestre: rpc error: code = FailedPrecondition desc = insufficient healthy storage nodes
++ nao_existe /f12/x
++ local o
+++ /home/claude/b2/bin/client -q stat /f12/x
++ o='erro: consultar /f12/x: rpc error: code = NotFound desc = not found'
++ [[ erro: consultar /f12/x: rpc error: code = NotFound desc = not found == *NotFound* ]]
+### resultado: passou 

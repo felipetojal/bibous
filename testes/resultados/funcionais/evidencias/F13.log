@@ -1,0 +1,29 @@
+### F13 — Renomear/mover arquivo
+### esperado: conteúdo igual; origem some
+### início: 2026-11-30T13:53:54-0300
+
++ /home/claude/b2/bin/client -q mkdir -p /f13/d
+diretório criado /f13/d
++ gerar /tmp/bibous-testes-13374/a 7000
++ head -c 7000 /dev/urandom
++ /home/claude/b2/bin/client -q put /tmp/bibous-testes-13374/a /f13/a
+enviado /tmp/bibous-testes-13374/a -> /f13/a (6.8 KiB, 1 blocos, 3 réplicas) em 25ms
++ /home/claude/b2/bin/client -q mv /f13/a /f13/d/b
+movido /f13/a -> /f13/d/b
++ /home/claude/b2/bin/client -q get /f13/d/b /tmp/bibous-testes-13374/out
+baixado /f13/d/b -> /tmp/bibous-testes-13374/out (6.8 KiB) em 4ms, hash conferido
+++ sha /tmp/bibous-testes-13374/out
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/out
+++ cut '-d ' -f1
+++ sha /tmp/bibous-testes-13374/a
+++ command -v sha256sum
+++ sha256sum /tmp/bibous-testes-13374/a
+++ cut '-d ' -f1
++ [[ 3f64a81b9be77f688f22cdf3c5df6146676636a767febc919cb3bb66f6fa4bdd == \3\f\6\4\a\8\1\b\9\b\e\7\7\f\6\8\8\f\2\2\c\d\f\3\c\5\d\f\6\1\4\6\6\7\6\6\3\6\a\7\6\7\f\e\b\c\9\1\9\c\b\3\b\b\6\6\f\6\f\a\4\b\d\d ]]
++ nao_existe /f13/a
++ local o
+++ /home/claude/b2/bin/client -q stat /f13/a
++ o='erro: consultar /f13/a: rpc error: code = NotFound desc = not found'
++ [[ erro: consultar /f13/a: rpc error: code = NotFound desc = not found == *NotFound* ]]
+### resultado: passou 
